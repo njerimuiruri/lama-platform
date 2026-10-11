@@ -58,7 +58,7 @@ export default function BeninDashboard() {
                         <div>
                             <h1 className="text-2xl sm:text-3xl font-bold text-gray-900">What households in Glazoué told us</h1>
                             <p className="text-gray-500 mt-1.5 max-w-2xl">
-                                Household survey in Glazoué commune, Benin — on farming, climate impacts, information, adaptation and
+                                Household survey in Glazoué commune, Benin, on farming, climate impacts, information, adaptation and
                                 finance. Pick a topic, then compare groups.
                             </p>
                             <p className="mt-3 inline-flex items-center gap-2 rounded-full bg-gray-100 px-3 py-1.5 text-xs text-gray-600">

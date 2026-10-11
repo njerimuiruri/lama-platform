@@ -49,22 +49,25 @@ export function ChartCard({ title, subtitle, legend, table, footnote, children, 
     const hide = useCallback(() => setTip(null), []);
 
     return (
-        <section ref={cardRef} className={`relative rounded-2xl border border-gray-100 bg-white p-5 sm:p-6 ${className}`}>
-            <div className="flex flex-wrap items-start justify-between gap-3 mb-4">
-                <div className="min-w-0">
-                    <h3 className="font-semibold text-gray-900">{title}</h3>
+        <section ref={cardRef} className={`relative flex flex-col rounded-2xl border border-gray-100 bg-white p-5 sm:p-6 shadow-[0_1px_2px_rgba(16,24,40,0.04)] ${className}`}>
+            {/* Title on the left, chart/table switch always pinned top-right */}
+            <div className="flex items-start justify-between gap-3 mb-4">
+                <div className="min-w-0 flex-1">
+                    <h3 className="font-semibold text-gray-900 leading-snug">{title}</h3>
                     {subtitle && <p className="text-sm text-gray-500 mt-0.5">{subtitle}</p>}
                 </div>
                 {table && (
-                    <div className="inline-flex rounded-lg border border-gray-200 p-0.5 text-xs flex-shrink-0" role="group" aria-label="Chart or table view">
+                    <div className="inline-flex rounded-lg bg-gray-100 p-0.5 text-xs flex-shrink-0" role="group" aria-label="Chart or table view">
                         {[{ key: 'chart', icon: BarChart3, label: 'Chart' }, { key: 'table', icon: Table2, label: 'Table' }].map(({ key, icon: Icon, label }) => (
                             <button
                                 key={key}
                                 onClick={() => setView(key)}
                                 aria-pressed={view === key}
-                                className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-md font-medium transition-colors ${view === key ? 'bg-gray-900 text-white' : 'text-gray-500 hover:text-gray-900'}`}
+                                aria-label={`Show as ${label.toLowerCase()}`}
+                                title={`Show as ${label.toLowerCase()}`}
+                                className={`inline-flex items-center gap-1 px-2 py-1 rounded-md font-medium transition-all ${view === key ? 'bg-white text-gray-900 shadow-sm' : 'text-gray-500 hover:text-gray-900'}`}
                             >
-                                <Icon className="w-3.5 h-3.5" />{label}
+                                <Icon className="w-3.5 h-3.5" /><span className="hidden xl:inline">{label}</span>
                             </button>
                         ))}
                     </div>
@@ -77,7 +80,7 @@ export function ChartCard({ title, subtitle, legend, table, footnote, children, 
                 {view === 'chart' ? children : <DataTable {...table} />}
             </TipContext.Provider>
 
-            {footnote && <p className="mt-4 text-xs text-gray-400">{footnote}</p>}
+            {footnote && <p className="mt-auto pt-4 text-xs text-gray-400 leading-relaxed">{footnote}</p>}
 
             {tip && view === 'chart' && (
                 <div
@@ -265,6 +268,74 @@ export function StackedRows({ rows }) {
                 </li>
             ))}
         </ul>
+    );
+}
+
+/* ─────────────────────────────────────────────
+   Pictogram — one sack per bag, partly filled for fractions
+───────────────────────────────────────────── */
+const SACK_PATH = 'M7.5 2.5h7l-1.6 3.2c3.6 1.6 5.6 5.2 5.6 9.3 0 4.2-3.2 6.5-7.5 6.5S3.5 19.2 3.5 15c0-4.1 2-7.7 5.6-9.3L7.5 2.5z';
+
+function Sack({ fill, color, id }) {
+    return (
+        <svg viewBox="0 0 22 22" className="w-7 h-7 sm:w-8 sm:h-8 flex-shrink-0" aria-hidden="true">
+            <defs>
+                <clipPath id={id}><rect x="0" y="0" width={fill >= 1 ? 22 : 3.5 + 15 * fill} height="22" /></clipPath>
+            </defs>
+            <path d={SACK_PATH} fill={color} opacity="0.15" />
+            <path d={SACK_PATH} fill={color} clipPath={`url(#${id})`} />
+            <path d="M7.8 5.6h6.4" stroke="#fff" strokeWidth="1.2" strokeLinecap="round" clipPath={`url(#${id})`} />
+        </svg>
+    );
+}
+
+// rows: [{ key, label, sub, value (in units), color, dimmed, tip, caption }]
+export function PictogramRows({ rows, unit = 'bag' }) {
+    const max = Math.ceil(Math.max(...rows.map(r => r.value)));
+    return (
+        <ul className="space-y-4">
+            {rows.map(row => (
+                <PictogramRow key={row.key} row={row} max={max} unit={unit} />
+            ))}
+        </ul>
+    );
+}
+
+function PictogramRow({ row, max, unit }) {
+    const tipProps = useMarkProps(row.tip, `${row.label}: ${row.value} ${unit}s`);
+    const markProps = row.tip ? tipProps : {}; // no focus stop when there is nothing to show
+    return (
+        <li className={`transition-opacity ${row.dimmed ? 'opacity-30' : ''}`}>
+            <div className="flex items-baseline justify-between gap-3">
+                <p className="text-sm text-gray-800">{row.label}{row.sub && <span className="ml-2 text-[11px] text-gray-400">{row.sub}</span>}</p>
+                <p className="text-sm font-semibold text-gray-900 tabular-nums">{row.caption}</p>
+            </div>
+            <div {...markProps} className="mt-1.5 flex flex-wrap gap-0.5 rounded outline-none focus-visible:ring-2 focus-visible:ring-emerald-500">
+                {Array.from({ length: max }, (_, i) => (
+                    <Sack key={i} id={`sack-${row.key}-${i}`} color={row.color} fill={Math.min(Math.max(row.value - i, 0), 1)} />
+                ))}
+            </div>
+        </li>
+    );
+}
+
+/* ─────────────────────────────────────────────
+   Waffle — 100 squares, "X in every 100 people"
+───────────────────────────────────────────── */
+// segments: [{ key, label, value (0–100), color }] — rounded so the squares add to 100
+export function Waffle({ segments, label }) {
+    const rounded = segments.map(s => ({ ...s, cells: Math.round(s.value) }));
+    const drift = 100 - rounded.reduce((sum, s) => sum + s.cells, 0);
+    rounded[rounded.length - 1].cells += drift;
+    const cells = rounded.flatMap(s => Array.from({ length: s.cells }, () => s));
+    return (
+        <div role="img" className="w-[140px] flex-shrink-0" aria-label={`${label}: ${rounded.map(s => `${s.cells} in 100 ${s.label.toLowerCase()}`).join(', ')}`}>
+            <div className="grid grid-cols-10 gap-[3px]">
+                {cells.map((s, i) => (
+                    <span key={i} className="aspect-square rounded-[3px]" style={{ backgroundColor: s.color }} title={s.label} />
+                ))}
+            </div>
+        </div>
     );
 }
 

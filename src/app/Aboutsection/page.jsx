@@ -66,7 +66,7 @@ const DataPlatformsSection = () => {
         const value = Number(stats?.[key]);
         return Number.isFinite(value) ? value : 0;
     };
-    const show = (value) => (loading ? '…' : value > 0 ? value.toLocaleString() : '—');
+    const show = (value) => (loading ? '…' : value > 0 ? value.toLocaleString() : '0');
 
     const total = groups.flatMap(g => g.items).reduce((sum, item) => sum + count(item.key), 0);
 
@@ -84,7 +84,7 @@ const DataPlatformsSection = () => {
                             Explore our climate data
                         </h2>
                         <p className="text-gray-500 mt-2 max-w-xl">
-                            Adaptation indicators from global frameworks down to Kenyan counties — updated as new data is added.
+                            Adaptation indicators from global frameworks down to Kenyan counties, updated as new data is added.
                         </p>
                     </div>
                     <div className="self-start sm:self-auto text-left sm:text-right">

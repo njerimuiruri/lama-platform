@@ -1,0 +1,555 @@
+﻿row,county,yield_answer,yield_status,food_kg,food_bags,crops_kg,milk_litres,not_measured,yield_notes,distance_answer,distance_km,distance_notes
+2,Kisumu,100 liters of milk,converted,,,,100,,,500m,0.5,metres converted to km
+3,Kisumu,30kg,converted,30,0.3,unnamed crop: 30,,,,500m,0.5,metres converted to km
+4,Kisumu,60kg,converted,60,0.7,unnamed crop: 60,,,,500m,0.5,metres converted to km
+5,Kisumu,20kg,converted,20,0.2,unnamed crop: 20,,,,500m,0.5,metres converted to km
+6,Kisumu,120kg,converted,120,1.3,unnamed crop: 120,,,,500m,0.5,metres converted to km
+7,Kisumu,30kg,converted,30,0.3,unnamed crop: 30,,,,300m,0.3,metres converted to km
+8,Nandi,8900,converted,,,cash crop (not named): 8900,,,"""8900"" has no unit, read as kg; large amount with no crop named, treated as a cash crop (tea or sugarcane)",5KM,5,km
+9,Kisumu,30kg,converted,30,0.3,unnamed crop: 30,,,,500m,0.5,metres converted to km
+10,Kisumu,10 bags,converted,900,10,unnamed crop: 900,,,,500m,0.5,metres converted to km
+11,Nandi,40,converted,3600,40,unnamed crop: 3600,,,"""40"" has no unit, read as bags",3KM,3,km
+12,Nandi,37,converted,3330,37,unnamed crop: 3330,,,"""37"" has no unit, read as bags",5KM,5,km
+13,Kisumu,20 bags,converted,1800,20,unnamed crop: 1800,,,,500m,0.5,metres converted to km
+14,Kisumu,3 bags,converted,270,3,unnamed crop: 270,,,,700m,0.7,metres converted to km
+15,Kisumu,2bags,converted,180,2,unnamed crop: 180,,,,500m,0.5,metres converted to km
+16,Kisumu,5bags,converted,450,5,unnamed crop: 450,,,,800m,0.8,metres converted to km
+17,Kisumu,3 bags,converted,270,3,unnamed crop: 270,,,,800m,0.8,metres converted to km
+18,Kisumu,4 bags,converted,360,4,unnamed crop: 360,,,,1km,1,km
+19,Kisumu,3bags,converted,270,3,unnamed crop: 270,,,,1km,1,km
+20,Nandi,32 bags per hector depending on prevailing climatic conditions,converted,2880,32,unnamed crop: 2880,,,quoted for an area of land; used as the household total,2KM,2,km
+21,Nandi,4 tonnes of tea,converted,,,tea: 4000,,,,800,0.8,no unit; large number read as metres
+22,Nandi,3 bags of maize,converted,270,3,maize: 270,,,,300,0.3,no unit; large number read as metres
+23,Nandi,4 tonnes of tea,converted,,,tea: 4000,,,,2000,2,no unit; large number read as metres
+24,Nandi,5,converted,450,5,unnamed crop: 450,,,"""5"" has no unit, read as bags",1km,1,km
+25,Nandi,3 bags of maize,converted,270,3,maize: 270,,,,1km,1,km
+26,Nandi,5bags of maize,converted,450,5,maize: 450,,,,3km,3,km
+27,Nandi,33,converted,2970,33,unnamed crop: 2970,,,"""33"" has no unit, read as bags",2KM,2,km
+28,Nandi,25,converted,2250,25,unnamed crop: 2250,,,"""25"" has no unit, read as bags",3.6KM,3.6,km
+29,Nandi,25,converted,2250,25,unnamed crop: 2250,,,"""25"" has no unit, read as bags",8KM,8,km
+30,Nandi,35,converted,3150,35,unnamed crop: 3150,,,"""35"" has no unit, read as bags",10KM,10,km
+31,Nandi,23,converted,2070,23,unnamed crop: 2070,,,"""23"" has no unit, read as bags",7KM,7,km
+32,Nandi,10tonnes of tea and 5bags of maize,converted,450,5,tea: 10000; maize: 450,,,,2km,2,km
+33,Nandi,6tonnes,converted,,,cash crop (not named): 6000,,,,2km,2,km
+34,Nandi,"8 bags of maize, 1 bag of beans",converted,810,9,maize: 720; beans: 90,,,,3,3,no unit; read as km
+35,Nandi,5 tonnes of tea,converted,,,tea: 5000,,,,2,2,no unit; read as km
+36,Nandi,"1 bag ,500 kgs 4000litres at good seasons,",converted,590,6.6,unnamed crop: 590,4000,,,Less than 1km,0.5,"""less than 1 km"" read as 0.5 km"
+37,Nandi,50_90,unclear,,,,,,,3km,3,km
+38,Nandi,"6,400Kgs",converted,,,cash crop (not named): 6400,,,"large amount with no crop named, treated as a cash crop (tea or sugarcane)",500M,0.5,metres converted to km
+39,Nandi,"2 to 3 bags of maize ,approximately 250 kgs",converted,520,5.8,maize: 520,,,,1km,1,km
+40,Nandi,128KGs,converted,128,1.4,unnamed crop: 128,,,,1KM,1,km
+41,Nandi,"5000kgs of tea leaves ,2 bags of maize",converted,180,2,tea: 5000; maize: 180,,,,1Â½kilometres,1.5,km
+42,Nandi,450 kgs of tea leaves,converted,,,tea: 450,,,,1km,1,km
+43,Nandi,180bags per 90Kg,converted,,,cash crop (not named): 16200,,,"large amount with no crop named, treated as a cash crop (tea or sugarcane)",1KM,1,km
+44,Nandi,"5 bags of maize, 5000kg of tea",converted,450,5,maize: 450; tea: 5000,,,,2,2,no unit; read as km
+45,Nandi,"5 bags of maize, 4800kg of tea",converted,450,5,maize: 450; tea: 4800,,,,2,2,no unit; read as km
+46,Nandi,"150kg of tea, 6bags of maize",converted,540,6,tea: 150; maize: 540,,,,1,1,no unit; read as km
+47,Nandi,56(90kg) bags,converted,,,cash crop (not named): 5040,,,"large amount with no crop named, treated as a cash crop (tea or sugarcane)",800Metres,0.8,metres converted to km
+48,Nandi,125(90KGs),converted,90,1,unnamed crop: 90,,,,3KM,3,km
+49,Nandi,4 tonnes of tea,converted,,,tea: 4000,,,,3,3,no unit; read as km
+50,Vihiga,I only plant nepier grass for my goats .,unclear,,,,,,,App 2 KM,2,km
+51,Nandi,132 per 90KG bags,converted,90,1,unnamed crop: 90,,,,2KM,2,km
+52,Nandi,"15 tonnes of tea, 10bags of maize and 4bags of beans",converted,1260,14,tea: 15000; maize: 900; beans: 360,,,,2.5,2.5,no unit; read as km
+53,Nandi,300 per 90 kg of bags,converted,90,1,unnamed crop: 90,,,,"It depends, sometimes the vehicle comes upto the homestead to pick the tea leaves",,unclear
+54,Vihiga,0.25kg bag of maize,converted,0.25,0,maize: 0,,,,1km,1,km
+55,Nandi,6 litres per cow,converted,,,,6,,,600Metres,0.6,metres converted to km
+56,Vihiga,"3 (90 kg) bag Maize, 1/2 bag (90kg)",converted,315,3.5,maize: 315,,,,app 3 KM,3,km
+57,Nandi,200Kg bags per 90 KG only when there is sufficient rainfall and less when there is insufficient or unbearable raining,unclear,,,,,,,800metres,0.8,metres converted to km
+58,Vihiga,Depending on the season sometimes on a good season she can harvest 2bags of maize and sometimes 1/2 a bag and thieves too are a great challenge,converted,270,3,maize: 270,,,,2 km,2,km
+59,Vihiga,2 bags maize ...10 koros maize,converted,180,2,maize: 180,,,,2 KM,2,km
+60,Vihiga,1bag on low season and 2 bags on a high season,converted,270,3,unnamed crop: 270,,,,1km,1,km
+61,Nandi,1 tonne,converted,,,cash crop (not named): 1000,,,,2,2,no unit; read as km
+62,Nandi,2 tonnes of tea,converted,,,tea: 2000,,,,2,2,no unit; read as km
+63,Nandi,"2 tonnes of tea, 1 bag of maize,1 bags of beans",converted,180,2,tea: 2000; maize: 90; beans: 90,,,,3,3,no unit; read as km
+64,Nandi,"2 tonnes of tea,3 bags of maize",converted,270,3,tea: 2000; maize: 270,,,,3,3,no unit; read as km
+65,Nandi,1 tonne of tea,converted,,,tea: 1000,,,,3,3,no unit; read as km
+66,Vihiga,Tea is the major produce - Last year I got 23 tonnes but am not sure because my wife is the one who is usually handling the tea farm .,converted,,,tea: 23090,,,"""1 who is usually handling the tea farm ."" has no unit, read as bags",Almost 4 Km to Stendiksa market .,4,km
+67,Vihiga,Tea - 1 basket is 8 kg ... Approximately 50 baskets in a year .,converted,,,tea: 400,,,converted by hand: 50 baskets × 8 kg,Almost 4 Km,4,km
+68,Vihiga,Between 1 -2bag,converted,135,1.5,unnamed crop: 135,,,,2km,2,km
+69,Vihiga,1 bag of maize,converted,90,1,maize: 90,,,,1km,1,km
+70,Vihiga,1 bag,converted,90,1,unnamed crop: 90,,,,3 km approximately,3,km
+71,Vihiga,1/2 bag maize . Cassavas I cant quantify,converted,45,0.5,maize: 45,,,,Approximately 2 km,2,km
+72,Nandi,8 tonnes of tea and 4 bags of maize,converted,360,4,tea: 8000; maize: 360,,,,2.5,2.5,no unit; read as km
+73,Nandi,"20,000kgs",converted,,,cash crop (not named): 20000,,,"large amount with no crop named, treated as a cash crop (tea or sugarcane)",100M,0.1,metres converted to km
+74,Nandi,2 bags of maize,converted,180,2,maize: 180,,,,2km,2,km
+75,Nandi,400kg per month,converted,,,cash crop (not named): 4800,,,"converted by hand: monthly harvest of 400 kg, typical of tea",1KM,1,km
+76,Nandi,6000 bags of tea leaves,converted,,,tea: 6000,,,"converted by hand: read as 6,000 kg of tea",2kilometres,2,km
+77,Nandi,36000 kilos of tea leaves,converted,,,tea: 36000,,,,3kilometres,3,km
+78,Nandi,"4 bags of maize per acre,3600kg of tea leaves",converted,360,4,maize: 360; tea: 3600,,,quoted for an area of land; used as the household total,1km,1,km
+79,Nandi,6 bags of maize on 1 acre of land,converted,540,6,maize: 540,,,,1km,1,km
+80,Kisumu,2 bags of maize,converted,180,2,maize: 180,,,,1 KM,1,km
+81,Nandi,2 bags Maize and tea leaves 500kgs per month,converted,180,2,maize: 180; tea: 6000,,,,2kilometres,2,km
+82,Nandi,3600 bags Kg,converted,3600,40,unnamed crop: 3600,,,"converted by hand: read as 3,600 kg",200M,0.2,metres converted to km
+83,Kisumu,5 bags of maize(90kg) and 45kgs of beans,converted,495,5.5,maize: 450; beans: 45,,,,5km,5,km
+84,Kisumu,15-30 bags of major crops like maize or beans per yea,converted,2025,22.5,maize: 2025,,,,an average of 5 km.,5,km
+85,Nandi,1300 bags in Kgs,converted,1300,14.4,unnamed crop: 1300,,,"converted by hand: read as 1,300 kg",300Metres,0.3,metres converted to km
+86,Kisumu,52,converted,4680,52,unnamed crop: 4680,,,"""52"" has no unit, read as bags",8,8,no unit; read as km
+87,Kisumu,20 bags of maize,converted,1800,20,maize: 1800,,,,5 km,5,km
+88,Kisumu,50 Bags of maize.,converted,4500,50,maize: 4500,,,,1 KM,1,km
+89,Kisumu,4,converted,360,4,unnamed crop: 360,,,"""4"" has no unit, read as bags",8km,8,km
+90,Nandi,3 sacks of Maize when their is no faulty or rotting.,converted,270,3,maize: 270,,,,2KM,2,km
+91,Kisumu,"10 bags of maize, 50 bunches of bananas, 2 bags of beans",converted,1080,12,maize: 900; beans: 180,,50 bunches,,2,2,no unit; read as km
+92,Kisumu,2 bags of maize of 90kg each and 1 bag of sorghut (90kg),converted,270,3,maize: 180; sorghum: 90,,,,5km,5,km
+93,Kisumu,"8bags of maize; 30 stalks of bananas and 2sacks of sweat potatoes of 90 kg sack ,4sacks of 90 kg cassava",converted,1260,14,maize: 720; sweet potatoes: 180; cassava: 360,,30 stalks,,I km,1,km
+94,Nandi,"2 bags of maize, 500 kgs",converted,680,7.6,maize: 680,,,,2km,2,km
+95,Kisumu,30 bags of maize,converted,2700,30,maize: 2700,,,,1.5 KM,1.5,km
+96,Kisumu,140kg,converted,140,1.6,unnamed crop: 140,,,,5,5,no unit; read as km
+97,Kisumu,"25 bags,40 kgs of beans",converted,2290,25.4,unnamed crop: 2250; beans: 40,,,,5 km,5,km
+98,Kisumu,1 bag of maize,converted,90,1,maize: 90,,,,2,2,no unit; read as km
+99,Kisumu,2 bags,converted,180,2,unnamed crop: 180,,,,5km,5,km
+100,Kisumu,"2 bags of maize, (50kg bags)",converted,100,1.1,maize: 100,,,converted by hand: 2 × 50 kg bags,3,3,no unit; read as km
+101,Kisumu,27 sacks of maize,converted,2430,27,maize: 2430,,,,1,1,no unit; read as km
+102,Vihiga,2bags,converted,180,2,unnamed crop: 180,,,,1km,1,km
+103,Kisumu,1 bag,converted,90,1,unnamed crop: 90,,,,1.5,1.5,no unit; read as km
+104,Kisumu,50 kg of maize/less than 1 bag,converted,50,0.6,maize: 50,,,converted by hand: 50 kg,2 km,2,km
+105,Kisumu,Sukumwiki 40 bags,converted,,,vegetables: 3600,,,,1,1,no unit; read as km
+106,Kisumu,6,converted,540,6,unnamed crop: 540,,,"""6"" has no unit, read as bags",8,8,no unit; read as km
+107,Kisumu,"30 bags of maize,15 bags of beans",converted,4050,45,maize: 2700; beans: 1350,,,,5.2 km,5.2,km
+108,Kisumu,1-2 bags,converted,135,1.5,unnamed crop: 135,,,,Below 1 Km,0.5,"""less than 1 km"" read as 0.5 km"
+109,Kisumu,"10 bags of maize, 5 kgs of beans",converted,905,10.1,maize: 900; beans: 5,,,,5.4km,5.4,km
+110,Nandi,5 tonnes,converted,,,cash crop (not named): 5000,,,,2,2,no unit; read as km
+111,Nandi,3bags of maize,converted,270,3,maize: 270,,,,1,1,no unit; read as km
+112,Nandi,3 bags of maize,converted,270,3,maize: 270,,,,1,1,no unit; read as km
+113,Nandi,"3 tonnes of tea, 2 bags of maize",converted,180,2,tea: 3000; maize: 180,,,,4,4,no unit; read as km
+114,Kisumu,"40 bags of maize, 20 bags of beans",converted,5400,60,maize: 3600; beans: 1800,,,,4 km,4,km
+115,Kisumu,15 bags of maize and 6 bags of beans,converted,1890,21,maize: 1350; beans: 540,,,,1 KM,1,km
+116,Kisumu,100 basin of fish,converted,,,,,100 basin,,5km,5,km
+117,Kisumu,"3 bags of maize ,14 bags of maize ,1 bag ,4 bags of cassava",converted,1980,22,maize: 1620; cassava: 360,,,,5 km,5,km
+118,Nandi,2 bags of maize,converted,180,2,maize: 180,,,,2km,2,km
+119,Kisumu,4 bags of maize,converted,360,4,maize: 360,,,,5KM,5,km
+120,Kisumu,"13 bags of maize,3 bags of beans,2 bags of groundnut",converted,1620,18,maize: 1170; beans: 270; groundnuts: 180,,,,2 KM,2,km
+121,Kisumu,"25 bags of maize, 20 bags of beans",converted,4050,45,maize: 2250; beans: 1800,,,,5 km,5,km
+122,Kisumu,50 bags of fish,converted,,,fish: 4500,,,,5,5,no unit; read as km
+123,Kisumu,18 bags of maize and 6 bags of beans,converted,2160,24,maize: 1620; beans: 540,,,,2 KM,2,km
+124,Kisumu,6 bags,converted,540,6,unnamed crop: 540,,,,6km,6,km
+125,Kisumu,Â½ a bag,converted,90,1,unnamed crop: 90,,,,4,4,no unit; read as km
+126,Kisumu,2,converted,180,2,unnamed crop: 180,,,"""2"" has no unit, read as bags",2,2,no unit; read as km
+127,Kisumu,4,converted,360,4,unnamed crop: 360,,,"""4"" has no unit, read as bags",2,2,no unit; read as km
+128,Kisumu,0.5 bag,converted,45,0.5,unnamed crop: 45,,,,3km,3,km
+129,Kisumu,2,converted,180,2,unnamed crop: 180,,,"""2"" has no unit, read as bags",3,3,no unit; read as km
+130,Kisumu,2 bags,converted,180,2,unnamed crop: 180,,,,2 km,2,km
+131,Kisumu,10 bags,converted,900,10,unnamed crop: 900,,,,2 Km,2,km
+132,Kisumu,90 bags,converted,,,cash crop (not named): 8100,,,"large amount with no crop named, treated as a cash crop (tea or sugarcane)",2 Km,2,km
+133,Kisumu,8bags of maize and 8 bags of milet,converted,1440,16,maize: 720; millet: 720,,,,2,2,no unit; read as km
+134,Kisumu,The fisherman can't quantify the quantity of fish because it keeps on fluctuating.,unclear,,,,,,,100metres,0.1,metres converted to km
+135,Kisumu,The farmer deals in dairy with 2 dairy cows getting on average 7 litres of milk from one cow daily,converted,,,,7,,,4,4,no unit; read as km
+136,Kisumu,2 bags,converted,180,2,unnamed crop: 180,,,,3km,3,km
+137,Nandi,7200kg and 2 bags of maize,converted,180,2,maize: 180; cash crop (not named): 7200,,,"large amount with no crop named, treated as a cash crop (tea or sugarcane)",2,2,no unit; read as km
+138,Nandi,1 tonne,converted,,,cash crop (not named): 1000,,,,2,2,no unit; read as km
+139,Kisumu,4 bag of 90 kgs each for maize,converted,360,4,maize: 360,,,,1.5 km,1.5,km
+140,Kisumu,100kg,converted,100,1.1,unnamed crop: 100,,,,10km,10,km
+141,Kisumu,1.5 bags of maize,converted,135,1.5,maize: 135,,,,3km,3,km
+142,Kisumu,100kg of kales,converted,,,vegetables: 100,,,,6km,6,km
+143,Kisumu,3bags of maize and 5tins of beans,converted,280,3.1,maize: 270; beans: 10,,,,1km,1,km
+144,Kisumu,Maize 7 bags of 40 kg,converted,280,3.1,maize: 280,,,,1.7km,1.7,km
+145,Kisumu,"10 bags of maize, 2 bags of beans",converted,1080,12,maize: 900; beans: 180,,,,1KM,1,km
+146,Kisumu,"4 sacks of maize , 1 bag of beans",converted,450,5,maize: 360; beans: 90,,,,4km,4,km
+147,Kisumu,4 bags,converted,360,4,unnamed crop: 360,,,,3km,3,km
+148,Kisumu,"2 bags of maize , 6 kg of beans",converted,186,2.1,maize: 180; beans: 6,,,,2,2,no unit; read as km
+149,Kisumu,3bags of maize and 2 litres a day,converted,270,3,maize: 270,730,,,2.7kms,2.7,km
+150,Kisumu,2 bags,converted,180,2,unnamed crop: 180,,,,5km,5,km
+151,Kisumu,1 bag,converted,90,1,unnamed crop: 90,,,,1.5,1.5,no unit; read as km
+152,Nandi,1000kg,converted,1000,11.1,unnamed crop: 1000,,,,2,2,no unit; read as km
+153,Nandi,2500kg of tea,converted,,,tea: 2500,,,,2,2,no unit; read as km
+154,Kisumu,2 bags of maize 3 sacks of kales monthly,converted,180,2,maize: 180; vegetables: 3240,,,,5km,5,km
+155,Kisumu,About 1 and half sack of 40kg sack and 2 litres per Day,converted,60,0.7,unnamed crop: 60,730,,converted by hand: 1.5 × 40 kg sacks; 2 litres a day,1.5 km,1.5,km
+156,Kisumu,"3 bags of maize, about a quarter tonne of cassava, and a small sack of groundnuts, depending on the rains",converted,520,5.8,maize: 270; cassava: 250,,,,2,2,no unit; read as km
+157,Kisumu,6,converted,540,6,unnamed crop: 540,,,"""6"" has no unit, read as bags",5,5,no unit; read as km
+158,Nandi,"4 bags of maize, 50 kg of kales",converted,360,4,maize: 360; vegetables: 50,,,,3,3,no unit; read as km
+159,Nandi,1 tonne,converted,,,cash crop (not named): 1000,,,,3,3,no unit; read as km
+160,Kisumu,5 bags of maize,converted,450,5,maize: 450,,,,5.5 km,5.5,km
+161,Kisumu,8 bags of maize,converted,720,8,maize: 720,,,,3km,3,km
+162,Kisumu,180kgs,converted,180,2,unnamed crop: 180,,,,0.5km,0.5,km
+163,Nandi,2700kg of tea and 4 bags of maize,converted,360,4,tea: 2700; maize: 360,,,,1,1,no unit; read as km
+164,Nandi,2600kg of tea and 2 bags of maize,converted,180,2,tea: 2600; maize: 180,,,,1,1,no unit; read as km
+165,Kisumu,5 sacks of maize,converted,450,5,maize: 450,,,,1,1,no unit; read as km
+166,Kisumu,7,converted,630,7,unnamed crop: 630,,,"""7"" has no unit, read as bags",1,1,no unit; read as km
+167,Kisumu,4 bags of maize,converted,360,4,maize: 360,,,,2,2,no unit; read as km
+168,Kisumu,2 sacks of maize,converted,180,2,maize: 180,,,,2,2,no unit; read as km
+169,Kisumu,4 sacks of maize,converted,360,4,maize: 360,,,,5,5,no unit; read as km
+170,Kisumu,2 bags,converted,180,2,unnamed crop: 180,,,,1Km,1,km
+171,Kisumu,1,converted,90,1,unnamed crop: 90,,,"""1"" has no unit, read as bags",3,3,no unit; read as km
+172,Kisumu,3,converted,270,3,unnamed crop: 270,,,"""3"" has no unit, read as bags",3,3,no unit; read as km
+173,Kisumu,8 bags of maize,converted,720,8,maize: 720,,,,1 Km,1,km
+174,Nandi,2 tonnes of tea,converted,,,tea: 2000,,,,2,2,no unit; read as km
+175,Nandi,3 tonnes,converted,,,cash crop (not named): 3000,,,,1,1,no unit; read as km
+176,Nandi,"2 bags of maize,1 tonne of tea",converted,180,2,maize: 180; tea: 1000,,,,2,2,no unit; read as km
+177,Nandi,1000kg of tea and 2bags of maize,converted,180,2,tea: 1000; maize: 180,,,,1,1,no unit; read as km
+178,Kisumu,6 bags of maize,converted,540,6,maize: 540,,,,5km,5,km
+179,Kisumu,6 bags,converted,540,6,unnamed crop: 540,,,,3 Km,3,km
+180,Kisumu,4 - 5 sacks of maize and 30 tins of beans,converted,465,5.2,maize: 405; beans: 60,,,,1 Km,1,km
+181,Kisumu,10 bags of maize and 2 bags of beans,converted,1080,12,maize: 900; beans: 180,,,,1Km,1,km
+182,Kisumu,5 bags,converted,450,5,unnamed crop: 450,,,,3 km,3,km
+183,Kisumu,2 bags,converted,180,2,unnamed crop: 180,,,,4 km,4,km
+184,Kisumu,6 tonnes of sugarcane,converted,,,sugarcane: 6000,,,,6,6,no unit; read as km
+185,Kisumu,"1.5 bags of maize ,8 Tonnes of sugarcane",converted,135,1.5,maize: 135; sugarcane: 8000,,,,5 km,5,km
+186,Kisumu,7 bags of maize,converted,630,7,maize: 630,,,,0.5 KM,0.5,km
+187,Kisumu,Less than 1 bag,converted,45,0.5,unnamed crop: 45,,,"converted by hand: ""less than a bag"" read as half a bag",2 km,2,km
+188,Kisumu,7 bags of maize,converted,630,7,maize: 630,,,,0.5Km,0.5,km
+189,Kisumu,About 5 tones,converted,,,cash crop (not named): 5000,,,,1.5km,1.5,km
+190,Kisumu,17,converted,1530,17,unnamed crop: 1530,,,"""17"" has no unit, read as bags",6,6,no unit; read as km
+191,Kisumu,About 1 tonne of Sugarcane and 0.5 bag of maize,converted,45,0.5,sugarcane: 1000; maize: 45,,,,0.5 km,0.5,km
+192,Kisumu,"10 tins of maize , sugarcane 15 tonnes",converted,20,0.2,maize: 20; sugarcane: 15000,,,,5 km,5,km
+193,Kisumu,3,converted,270,3,unnamed crop: 270,,,"""3"" has no unit, read as bags",3,3,no unit; read as km
+194,Kisumu,4,converted,360,4,unnamed crop: 360,,,"""4"" has no unit, read as bags",3.5,3.5,no unit; read as km
+195,Kisumu,4,converted,360,4,unnamed crop: 360,,,"""4"" has no unit, read as bags",2,2,no unit; read as km
+196,Kisumu,"72 tonnes of sugarcane , 30 bags of maize , 2 sacks of beans",converted,2880,32,sugarcane: 72000; maize: 2700; beans: 180,,,,6km,6,km
+197,Kisumu,70 tonnes,converted,,,cash crop (not named): 70000,,,,5km,5,km
+198,Kisumu,3,converted,270,3,unnamed crop: 270,,,"""3"" has no unit, read as bags",1.5km,1.5,km
+199,Kisumu,100,converted,,,cash crop (not named): 9000,,,"""100"" has no unit, read as bags; large amount with no crop named, treated as a cash crop (tea or sugarcane)",6,6,no unit; read as km
+200,Kisumu,"14 tonnes of sugarcane,4 bags of maize",converted,360,4,sugarcane: 14000; maize: 360,,,,6 km,6,km
+201,Kisumu,8 bags,converted,720,8,unnamed crop: 720,,,,3km,3,km
+202,Kisumu,About 7 tones of Sugarcane,converted,,,sugarcane: 7000,,,,0.5 km,0.5,km
+203,Kisumu,5 bags of maize,converted,450,5,maize: 450,,,,6km,6,km
+204,Kisumu,1 bag of maize 6 tins of cassava,converted,102,1.1,maize: 90; cassava: 12,,,,2 km,2,km
+205,Kisumu,40 bags of maize,converted,3600,40,maize: 3600,,,,2km,2,km
+206,Kisumu,70kgs bag of maize and also other vegetables.,converted,70,0.8,maize: 70,,,,0.3km,0.3,km
+207,Kisumu,60 tones of sugar cane.,converted,,,sugarcane: 60000,,,,1km,1,km
+208,Kisumu,"100tonnes , 30bags of maize",converted,2700,30,cash crop (not named): 100000; maize: 2700,,,,6km,6,km
+209,Kisumu,23 tonnes and 7 bags of maize,converted,630,7,cash crop (not named): 23000; maize: 630,,,,8km,8,km
+210,Kisumu,15 bags of maize and 30 tonnes,converted,1350,15,maize: 1350; cash crop (not named): 30000,,,,8km,8,km
+211,Kisumu,Around 30 bags,converted,2700,30,unnamed crop: 2700,,,,5kms,5,km
+212,Kisumu,Maize four bags of 90 kg and beans 1 bag or 90 kg sacks,converted,540,6,maize: 360; beans: 180,,,,5km,5,km
+213,Kisumu,"Maize 3 bags of 90 kg,1bag of beans 90kg,2 sacks of cassava of 90 kg",converted,630,7,maize: 270; beans: 180; cassava: 180,,,,5.5 km,5.5,km
+214,Kisumu,"40 bags of maize, 20 bags of beans",converted,5400,60,maize: 3600; beans: 1800,,,,4 km,4,km
+215,Kisumu,10 bags of maize 2 bags of kales 350 liters of milk,converted,900,10,maize: 900; vegetables: 180,350,,,0.5,0.5,no unit; read as km
+216,Kisumu,"20 bags of maize,20 bags of beans",converted,3600,40,maize: 1800; beans: 1800,,,,4 km,4,km
+217,Kisumu,7 bags of maize,converted,630,7,maize: 630,,,,2 KM,2,km
+218,Kisumu,"15 bags of maize,5 bags of beans,1 sack of cassava",converted,1890,21,maize: 1350; beans: 450; cassava: 90,,,,4 km,4,km
+219,Kisumu,0.5 sacks,converted,45,0.5,unnamed crop: 45,,,,5km,5,km
+220,Kisumu,"3 bags of maize grains ,1bag of beans and 40 stalks of bananas",converted,360,4,maize: 270; beans: 90,,40 stalks,,5km,5,km
+221,Kisumu,6 bags of maize,converted,540,6,maize: 540,,,,1 Km,1,km
+222,Kisumu,50 kg,converted,50,0.6,unnamed crop: 50,,,,1.5,1.5,no unit; read as km
+223,Kisumu,10 bags of maize,converted,900,10,maize: 900,,,,2 Km,2,km
+224,Kisumu,"5 bags of maize , 5 bags of beans,2 kgs of millet ,",converted,902,10,maize: 450; beans: 450; millet: 2,,,,4 km,4,km
+225,Kisumu,2bags of maize,converted,180,2,maize: 180,,,,3,3,no unit; read as km
+226,Kisumu,2 sacks of maize,converted,180,2,maize: 180,,,,2,2,no unit; read as km
+227,Kisumu,2.5 bags of maize,converted,225,2.5,maize: 225,,,,4,4,no unit; read as km
+228,Kisumu,2 bags of maize,converted,180,2,maize: 180,,,,4,4,no unit; read as km
+229,Kisumu,7 bags of maize,converted,630,7,maize: 630,,,,4,4,no unit; read as km
+230,Kisumu,7 sacks of maize,converted,630,7,maize: 630,,,,4,4,no unit; read as km
+231,Kisumu,3-4 bags plus Crates of tomatoes,converted,315,3.5,unnamed crop: 315,,,,6km,6,km
+232,Kisumu,4 sacks and 20 Crates of tomatoes,converted,360,4,unnamed crop: 360,,20 crates,,6-7 Km,6.5,km
+233,Kisumu,20 bags of maize of the two seasons,converted,1800,20,maize: 1800,,,,1 km to chemelil center,1,km
+234,Kisumu,6 bags in my 1 ha,converted,540,6,unnamed crop: 540,,,quoted for an area of land; used as the household total,2 km,2,km
+235,Kisumu,4.5 tonnes/ 18months of sugarcane,converted,,,sugarcane: 4500,,,,3km,3,km
+236,Kisumu,10 bags per 1.5ha,converted,900,10,unnamed crop: 900,,,quoted for an area of land; used as the household total,3.5km,3.5,km
+237,Kisumu,"25 bags of maize,15 bags of beans,10 bags of millet",converted,4500,50,maize: 2250; beans: 1350; millet: 900,,,,5km,5,km
+238,Kisumu,15 bags of sorghurm,converted,1350,15,sorghum: 1350,,,,1.5 KM,1.5,km
+239,Vihiga,"Approximately 1 bag of maize , beans 4 korokoros.",converted,98,1.1,maize: 90; beans: 8,,,,Approximately 1 km,1,km
+240,Kisumu,5 bags,converted,450,5,unnamed crop: 450,,,,6 km,6,km
+241,Kisumu,8 bags of maize,converted,720,8,maize: 720,,,,2 KM,2,km
+242,Vihiga,"2 bags of maize , 30 koros beans.",converted,240,2.7,maize: 180; beans: 60,,,,Almost 3 km.,3,km
+243,Kisumu,6 bags of sorghum,converted,540,6,sorghum: 540,,,,5km,5,km
+244,Kisumu,"10 bags of maize,4 bags of beans ,1 sack of cassava",converted,1350,15,maize: 900; beans: 360; cassava: 90,,,,5 km,5,km
+245,Kisumu,7 bags of maize 1 sack of beans,converted,720,8,maize: 630; beans: 90,,,,5 km,5,km
+246,Kisumu,7 bags of maize,converted,630,7,maize: 630,,,,6km,6,km
+247,Kisumu,13 bags of maize,converted,1170,13,maize: 1170,,,,5 km,5,km
+248,Vihiga,"6 bags of maize , 1.5 bags of beans",converted,675,7.5,maize: 540; beans: 135,,,,3 KM.,3,km
+249,Kisumu,bags of maize,unclear,,,,,,,2Km,2,km
+250,Kisumu,4 tonnes per my 1 ha,converted,,,cash crop (not named): 4000,,,,4 km,4,km
+251,Kisumu,"3 bags of maize ,half 90 kg bag of beans,and 120 stalks of bananas",converted,360,4,maize: 270; beans: 90,,120 stalks,,5km,5,km
+252,Kisumu,20 bags in my 1.5 ha,converted,1800,20,unnamed crop: 1800,,,quoted for an area of land; used as the household total,5km,5,km
+253,Kisumu,1,converted,90,1,unnamed crop: 90,,,"""1"" has no unit, read as bags",7km,7,km
+254,Kisumu,8 tones of sugarcane.,converted,,,sugarcane: 8000,,,,5km,5,km
+255,Kisumu,1 sack of maize,converted,90,1,maize: 90,,,,4,4,no unit; read as km
+256,Kisumu,2bagsof maize grains and 1bag of beans,converted,270,3,maize: 180; beans: 90,,,,5km,5,km
+257,Kisumu,5 bags of maize and beans 1 bag has across breed cow producing 5litres selling at,converted,540,6,maize: 450; beans: 90,5,,,5,5,no unit; read as km
+258,Kisumu,2 sacks,converted,180,2,unnamed crop: 180,,,,7km,7,km
+259,Kisumu,3 sacks of maize,converted,270,3,maize: 270,,,,5,5,no unit; read as km
+260,Kisumu,40 kg,converted,40,0.4,unnamed crop: 40,,,,1 km,1,km
+261,Kisumu,3 sacks,converted,270,3,unnamed crop: 270,,,,8km,8,km
+262,Kisumu,200 tonnes of Sugarcane,converted,,,sugarcane: 200000,,,,5km,5,km
+263,Kisumu,About 3 bags of 40 kgs each,converted,120,1.3,unnamed crop: 120,,,,3 km,3,km
+264,Kisumu,5 bags,converted,450,5,unnamed crop: 450,,,,2km,2,km
+265,Vihiga,"2 bags maize , 20 koros beans (last harvest season)",converted,220,2.4,maize: 180; beans: 40,,,,1 KM,1,km
+266,Kisumu,12 Tins of maize.,converted,24,0.3,maize: 24,,,,0.5km,0.5,km
+267,Kisumu,0.5,converted,45,0.5,unnamed crop: 45,,,"""0.5"" has no unit, read as bags",5,5,no unit; read as km
+268,Vihiga,"1 bag maize approximately, 4 koros beans , banana, cassavass i cannot quantify but atleast 8 big bananas per year .",converted,98,1.1,maize: 90; beans: 8; bananas: 720,,,"""8 big bananas per year ."" has no unit, read as bags",3 Km,3,km
+269,Kisumu,"7 litres of milk,3bags of maize",converted,270,3,maize: 270,7,,,2km,2,km
+270,Kisumu,14 bags of sorghurm and 6 bags of maize,converted,1800,20,sorghum: 1260; maize: 540,,,,5 KM,5,km
+271,Kisumu,4 bags of maize,converted,360,4,maize: 360,,,,3.5km,3.5,km
+272,Kisumu,50kgs of sukuma wiki.,converted,,,vegetables: 50,,,,1km,1,km
+273,Kisumu,3,converted,270,3,unnamed crop: 270,,,"""3"" has no unit, read as bags",3,3,no unit; read as km
+274,Kisumu,2,converted,180,2,unnamed crop: 180,,,"""2"" has no unit, read as bags",2,2,no unit; read as km
+275,Kisumu,2,converted,180,2,unnamed crop: 180,,,"""2"" has no unit, read as bags",2,2,no unit; read as km
+276,Kisumu,2,converted,180,2,unnamed crop: 180,,,"""2"" has no unit, read as bags",2.5,2.5,no unit; read as km
+277,Kisumu,3,converted,270,3,unnamed crop: 270,,,"""3"" has no unit, read as bags",2,2,no unit; read as km
+278,Kisumu,2,converted,180,2,unnamed crop: 180,,,"""2"" has no unit, read as bags",2,2,no unit; read as km
+279,Nandi,5000kg of tea and 2bags ofmaize,converted,180,2,tea: 5000; maize: 180,,,,2,2,no unit; read as km
+280,Nandi,2000kg of tea,converted,,,tea: 2000,,,,2,2,no unit; read as km
+281,Nandi,1000kg of tea,converted,,,tea: 1000,,,,3,3,no unit; read as km
+282,Nandi,3000kg of tea,converted,,,tea: 3000,,,,3,3,no unit; read as km
+283,Kisumu,2,converted,180,2,unnamed crop: 180,,,"""2"" has no unit, read as bags",1.5,1.5,no unit; read as km
+284,Kisumu,2,converted,180,2,unnamed crop: 180,,,"""2"" has no unit, read as bags",3,3,no unit; read as km
+285,Nandi,2 tonnes of tea,converted,,,tea: 2000,,,,3,3,no unit; read as km
+286,Nandi,4 bags of maize and 8 tins of beans,converted,376,4.2,maize: 360; beans: 16,,,,3,3,no unit; read as km
+287,Nandi,1 tonne of tea,converted,,,tea: 1000,,,,3,3,no unit; read as km
+288,Nandi,6 bags of maize,converted,540,6,maize: 540,,,,3,3,no unit; read as km
+289,Kisumu,4 bags,converted,360,4,unnamed crop: 360,,,,7km,7,km
+290,Kisumu,4 bags of maizÃ¨,converted,360,4,maize: 360,,,,5km,5,km
+291,Kisumu,40 bags,converted,3600,40,unnamed crop: 3600,,,,6km,6,km
+292,Kisumu,5 bags of kales,converted,,,vegetables: 450,,,,5km,5,km
+293,Kisumu,4 bags of maize,converted,360,4,maize: 360,,,,3 km,3,km
+294,Kisumu,8 bags of maize,converted,720,8,maize: 720,,,,5 KM,5,km
+295,Kisumu,2 bags of maize 600 liters of milk,converted,180,2,maize: 180,600,,,2 km,2,km
+296,Kisumu,2 bags of maize,converted,180,2,maize: 180,,,,3.5 km,3.5,km
+297,Kisumu,3bags of maize 4 bags of sorghum 10 kg of groundnuts,converted,640,7.1,maize: 270; sorghum: 360; groundnuts: 10,,,,2.5 km,2.5,km
+298,Kisumu,0.5 - 1 sack,converted,67.5,0.8,unnamed crop: 68,,,,4km,4,km
+299,Kisumu,6bags and 30-40 crates of tomatoes,converted,540,6,unnamed crop: 540,,30-40 crates,,6km,6,km
+300,Kisumu,About 50kgs every season,converted,50,0.6,unnamed crop: 50,,,,5kms sells in schools,5,km
+301,Kisumu,1 bag of maize,converted,90,1,maize: 90,,,,0.5 km,0.5,km
+302,Kisumu,35 bags of maize per 2.5 ha in a season.,converted,3150,35,maize: 3150,,,quoted for an area of land; used as the household total,7 kms,7,km
+303,Kisumu,17 bags of maize and 1 bag of beans,converted,1620,18,maize: 1530; beans: 90,,,,3km,3,km
+304,Kisumu,About 3 bags,converted,270,3,unnamed crop: 270,,,,2km,2,km
+305,Kisumu,8 bags of maize,converted,720,8,maize: 720,,,,4.5 KM,4.5,km
+306,Kisumu,16 bags of maize,converted,1440,16,maize: 1440,,,,5KM,5,km
+307,Kisumu,5 bags of maize 1.5 bags of beans,converted,585,6.5,maize: 450; beans: 135,,,,3.5km,3.5,km
+308,Kisumu,2 bags,converted,180,2,unnamed crop: 180,,,,About 2km,2,km
+309,Nandi,3800kg of tea,converted,,,tea: 3800,,,,3,3,no unit; read as km
+310,Nandi,2500kg of tea,converted,,,tea: 2500,,,,3,3,no unit; read as km
+311,Nandi,2000kg of tea,converted,,,tea: 2000,,,,3,3,no unit; read as km
+312,Nandi,"7000kg of tea, 10 bags of maize",converted,900,10,tea: 7000; maize: 900,,,,2,2,no unit; read as km
+313,Nandi,2 tonnes of tea,converted,,,tea: 2000,,,,2,2,no unit; read as km
+314,Nandi,1 tonne of tea,converted,,,tea: 1000,,,,3,3,no unit; read as km
+315,Nandi,13 bags of maize,converted,1170,13,maize: 1170,,,,3,3,no unit; read as km
+316,Nandi,1 tonne,converted,,,cash crop (not named): 1000,,,,1,1,no unit; read as km
+317,Kisumu,8 bags of maize and 1 bag of beans,converted,810,9,maize: 720; beans: 90,,,,3.7km,3.7,km
+318,Kisumu,5 bags,converted,450,5,unnamed crop: 450,,,,10km,10,km
+319,Kisumu,100 liters of milk,converted,,,,100,,,5km,5,km
+320,Kisumu,2 bags of maize in my 0.5 ha and 6 tones of sugarcane in my 2.5 ha.,converted,180,2,maize: 180; sugarcane: 6000,,,quoted for an area of land; used as the household total,6 kms,6,km
+321,Kisumu,50 bags,converted,4500,50,unnamed crop: 4500,,,,5 km,5,km
+322,Kisumu,30 bags,converted,2700,30,unnamed crop: 2700,,,,6km,6,km
+323,Kisumu,18 bags for the two seasons in 1 ha,converted,1620,18,unnamed crop: 1620,,,,3km,3,km
+324,Vihiga,"Maize 1 bag, beans 2 korokos",converted,94,1,maize: 90; beans: 4,,,,4 KM,4,km
+325,Vihiga,3 bags of maize and 20kgs of beans on a good season then 1bag sweet potatoes and cassava,converted,380,4.2,maize: 270; beans: 20; sweet potatoes: 90,,,,0.5km,0.5,km
+326,Vihiga,"2 bags of maize , 13;koros beans",converted,1350,15,maize: 1350,,,"""13"" has no unit, read as bags",5 KM,5,km
+327,Vihiga,20bags of maize,converted,1800,20,maize: 1800,,,,2km,2,km
+328,Kisumu,90kkg bag of maize per season,converted,90,1,maize: 90,,,converted by hand: one 90 kg bag,1.5km,1.5,km
+329,Kisumu,0.5 a bag,converted,90,1,unnamed crop: 90,,,,5 km no,5,km
+330,Kisumu,Maize gives 20 bags and beans 4bags,converted,2160,24,maize: 1800; beans: 360,,,,5km,5,km
+331,Kisumu,3 bags of maize,converted,270,3,maize: 270,,,,3.5km,3.5,km
+332,Kisumu,1 bag,converted,90,1,unnamed crop: 90,,,,About 5 km,5,km
+333,Kisumu,4 bags,converted,360,4,unnamed crop: 360,,,,5km,5,km
+334,Kisumu,10 Tins,converted,20,0.2,unnamed crop: 20,,,,1.5km,1.5,km
+335,Kisumu,2bags of maize and half a bag of beans,converted,225,2.5,maize: 180; beans: 45,,,,5km,5,km
+336,Kisumu,Less than a bag - 25 tins,converted,50,0.6,unnamed crop: 50,,,converted by hand: 25 tins × 2 kg,9km,9,km
+337,Kisumu,"15 bags of maize, 2 bags of beans, 6 litres of milk daily",converted,1530,17,maize: 1350; beans: 180,2190,,,3 8km,3.8,km
+338,Vihiga,"1 bag maize , 11 koros beans , bananas unpredictable",converted,112,1.2,maize: 90; beans: 22,,,,2.5 KM,2.5,km
+339,Kisumu,4 bags,converted,360,4,unnamed crop: 360,,,,5 km,5,km
+340,Kisumu,"22kg of sukuma wiki, 8kg of tomatoes and 13kg of onions",converted,,,vegetables: 43,,,,0.5 km,0.5,km
+341,Kisumu,10kg of milk per day.,converted,,,,3650,,,2 km,2,km
+342,Kisumu,1bag,converted,90,1,unnamed crop: 90,,,,Less than 1km,0.5,"""less than 1 km"" read as 0.5 km"
+343,Kisumu,4 bags of maize and 1 bag of beans,converted,450,5,maize: 360; beans: 90,,,,4,4,no unit; read as km
+344,Kisumu,15 bags of maize,converted,1350,15,maize: 1350,,,,5 KM,5,km
+345,Kisumu,70kgs of maize,converted,70,0.8,maize: 70,,,,2km,2,km
+346,Kisumu,"6 bags of maize, 50kg of coffee berries, 2 bags of beans",converted,720,8,maize: 540; coffee: 50; beans: 180,,,,3.7km,3.7,km
+347,Kisumu,5,converted,450,5,unnamed crop: 450,,,"""5"" has no unit, read as bags",2,2,no unit; read as km
+348,Kisumu,2,converted,180,2,unnamed crop: 180,,,"""2"" has no unit, read as bags",2,2,no unit; read as km
+349,Kisumu,25,converted,2250,25,unnamed crop: 2250,,,"""25"" has no unit, read as bags",10 km,10,km
+350,Vihiga,4 bags of maize and 1 bag of beans on a good season and on a low season 1.5 bag of maize and 20kg of beans,converted,605,6.7,maize: 495; beans: 110,,,,1.5km,1.5,km
+351,Kisumu,10 bags of maize and 2 bags of beans,converted,1080,12,maize: 900; beans: 180,,,,3.5 KM,3.5,km
+352,Kisumu,35 bags,converted,3150,35,unnamed crop: 3150,,,,6.5 km,6.5,km
+353,Kisumu,10 bags,converted,900,10,unnamed crop: 900,,,,8 km,8,km
+354,Kisumu,40 bags of maize for the two seasons,converted,3600,40,maize: 3600,,,,8 km,8,km
+355,Kisumu,8 bags,converted,720,8,unnamed crop: 720,,,,7 km,7,km
+356,Kisumu,20 bags of maize and 15 tones of sugarcane,converted,1800,20,maize: 1800; sugarcane: 15000,,,,3 to 4km,3.5,km
+357,Kisumu,25 bags,converted,2250,25,unnamed crop: 2250,,,,3km,3,km
+358,Vihiga,"7 bags of maize, 1 bag beans, napier grass (unquantifiable)",converted,720,8,maize: 630; beans: 90,,,,3 KM,3,km
+359,Kisumu,18 bags of maize and 4 bags of sorghurm,converted,1980,22,maize: 1620; sorghum: 360,,,,3 KM,3,km
+360,Kisumu,2,converted,180,2,unnamed crop: 180,,,"""2"" has no unit, read as bags",2,2,no unit; read as km
+361,Kisumu,2bags,converted,180,2,unnamed crop: 180,,,,9km,9,km
+362,Kisumu,2 bags,converted,180,2,unnamed crop: 180,,,,8km,8,km
+363,Kisumu,3,converted,270,3,unnamed crop: 270,,,"""3"" has no unit, read as bags",3,3,no unit; read as km
+364,Vihiga,"1.5 bags of maize , napier",converted,135,1.5,maize: 135,,,,3 Km approximately.,3,km
+365,Vihiga,"2 bags of maize , 1/4 bag (12 koros like last season)",converted,202.5,2.3,maize: 203,,,,2 Km to Majengo,2,km
+366,Kisumu,5 bags of maize,converted,450,5,maize: 450,,,,5km,5,km
+367,Kisumu,6 bags of maize,converted,540,6,maize: 540,,,,7km,7,km
+368,Kisumu,7 bags,converted,630,7,unnamed crop: 630,,,,8km,8,km
+369,Vihiga,"As per last year harvest it was 13 bags maize ,4 bags beans, Cassava i cant quantify, bananas atleast per month I harvest one .",converted,1530,17,maize: 1170; beans: 360,,,,4 Km to Majengo Market,4,km
+370,Kisumu,1 bag -1.5 bags,converted,90,1,unnamed crop: 90,,,,About 7-8 KM,7.5,km
+371,Kisumu,20 bags of maize and 30 tones of sugarcane,converted,1800,20,maize: 1800; sugarcane: 30000,,,,3 Km,3,km
+372,Kisumu,1 bag of maize,converted,90,1,maize: 90,,,,7km,7,km
+373,Kisumu,30 tins,converted,60,0.7,unnamed crop: 60,,,,5km,5,km
+374,Kisumu,3,converted,270,3,unnamed crop: 270,,,"""3"" has no unit, read as bags",3,3,no unit; read as km
+375,Kisumu,3 bags of maize 40 kg of beans,converted,310,3.4,maize: 270; beans: 40,,,,2 km,2,km
+376,Vihiga,1 bag of tea,converted,,,tea: 90,,,,1km,1,km
+377,Kisumu,40kg of tomatoes,converted,,,vegetables: 40,,,,1.5 km,1.5,km
+378,Kisumu,3bags,converted,270,3,unnamed crop: 270,,,,5km,5,km
+379,Kisumu,2 bags of maize,converted,180,2,maize: 180,,,,5km,5,km
+380,Kisumu,2 bags,converted,180,2,unnamed crop: 180,,,,1 Km,1,km
+381,Kisumu,5,converted,450,5,unnamed crop: 450,,,"""5"" has no unit, read as bags",5km,5,km
+382,Vihiga,48 litres of milk then 3 bags of maize,converted,270,3,maize: 270,48,,,2km,2,km
+383,Kisumu,Approximately 2 bags,converted,180,2,unnamed crop: 180,,,,1 Km,1,km
+384,Kisumu,1-10 bags,converted,495,5.5,unnamed crop: 495,,,,Around 7 kilometers to Katito or Pap Onditi.,7,km
+385,Kisumu,2 bags,converted,180,2,unnamed crop: 180,,,,1 Km,1,km
+386,Vihiga,3-4 bags of maize and 5 bunches of bananas bananas,converted,315,3.5,maize: 315,,5 bunches,,1km,1,km
+387,Kisumu,"10 bags of maize, 2 bags of beans",converted,1080,12,maize: 900; beans: 180,,,,3km,3,km
+388,Kisumu,10 bags,converted,900,10,unnamed crop: 900,,,,1 Km,1,km
+389,Kisumu,Between 30-45 tins,converted,75,0.8,unnamed crop: 75,,,,3km,3,km
+390,Kisumu,2 bags,converted,180,2,unnamed crop: 180,,,,2 Km,2,km
+391,Kisumu,3 bags,converted,270,3,unnamed crop: 270,,,,4,4,no unit; read as km
+392,Kisumu,3 bags of maize,converted,270,3,maize: 270,,,,5,5,no unit; read as km
+393,Vihiga,5 gorogoros of maize,converted,10,0.1,maize: 10,,,,1km,1,km
+394,Kisumu,3 bags of maize,converted,270,3,maize: 270,,,,5,5,no unit; read as km
+395,Kisumu,2 bags of maize,converted,180,2,maize: 180,,,,4,4,no unit; read as km
+396,Kisumu,2 bags,converted,180,2,unnamed crop: 180,,,,2 Kn,2,km
+397,Kisumu,1bag,converted,90,1,unnamed crop: 90,,,,1km,1,km
+398,Kisumu,2 bags,converted,180,2,unnamed crop: 180,,,,2 Km,2,km
+399,Kisumu,Three bags of maize and sometimes two of sorghum.,converted,450,5,maize: 270; sorghum: 180,,,"""2 of sorghum."" has no unit, read as bags",5 KM â€“ to Pap Onditi,5,km
+400,Kisumu,3 bags of maize,converted,270,3,maize: 270,,,,4,4,no unit; read as km
+401,Kisumu,10 bags of maize,converted,900,10,maize: 900,,,,4,4,no unit; read as km
+402,Kisumu,3 bags,converted,270,3,unnamed crop: 270,,,,3 Km,3,km
+403,Kisumu,15 bags of maize 3 bags of maize,converted,1620,18,maize: 1620,,,,3 km,3,km
+404,Kisumu,2 bags,converted,180,2,unnamed crop: 180,,,,3 Km,3,km
+405,Vihiga,8 bags of maize and 2.5 bags of sukuma wiki,converted,720,8,maize: 720; vegetables: 225,,,,2km,2,km
+406,Kisumu,10 bags of maize (90Kg),converted,900,10,maize: 900,,,,4KM,4,km
+407,Kisumu,Generally for food at home. But gives me about 2bags of maize and 0.5 bag of beans,converted,225,2.5,maize: 180; beans: 45,,,,1KM,1,km
+408,Kisumu,3 bags,converted,270,3,unnamed crop: 270,,,,3 Km,3,km
+409,Kisumu,5bags of maize and 3bags of beans at 4bags of beans,converted,720,8,maize: 450; beans: 270,,,,Less than 1km,0.5,"""less than 1 km"" read as 0.5 km"
+410,Vihiga,"2.5bags of maize,20 birds both layers and broiler",converted,225,2.5,maize: 225,,20 birds,,4km,4,km
+411,Vihiga,3 Bags of maize and 1 bag of beans,converted,360,4,maize: 270; beans: 90,,,,1km,1,km
+412,Vihiga,1/4 bag of maize,converted,22.5,0.3,maize: 23,,,,3km,3,km
+413,Kisumu,15 bags,converted,1350,15,unnamed crop: 1350,,,,7K.M,7,km
+414,Kisumu,15 bags,converted,1350,15,unnamed crop: 1350,,,,6KM,6,km
+415,Kisumu,2 bags,converted,180,2,unnamed crop: 180,,,,3 Km,3,km
+416,Kisumu,2 bags of cassava,converted,180,2,cassava: 180,,,,3.5 km,3.5,km
+417,Kisumu,4 bags of maize. 1 bag of beans. 60 kg of bananas. 30 kg of sukuma wiki,converted,360,4,maize: 360,,,,3km,3,km
+418,Kisumu,3 bags,converted,270,3,unnamed crop: 270,,,,3 Km,3,km
+419,Kisumu,4 bags,converted,360,4,unnamed crop: 360,,,,4 Km,4,km
+420,Kisumu,1bag about 20 tins of beans and few vegetables that can't quantity,converted,90,1,beans: 90,,,,1km,1,km
+421,Kisumu,5bags of maize 1 bag beans and veges,converted,540,6,maize: 450; beans: 90,,,,2km,2,km
+422,Kisumu,"2-3bags depending with the season , veges and beans",converted,225,2.5,unnamed crop: 225,,,,3km,3,km
+423,Kisumu,"Three bags of maize,and 50 stalks of bananas ayear andbeans one bag",converted,360,4,maize: 360,,50 stalks,,4km,4,km
+424,Kisumu,"12 bags of maize,and 245 stalks of bananas",converted,1080,12,maize: 1080,,245 stalks,,5km,5,km
+425,Vihiga,"Maize 1 bag , kales , nderema , raring of pork",converted,90,1,maize: 90,,,,Approximately 2 Km,2,km
+426,Vihiga,"4-5 bags maize , 2.5 beans , Milk (daily 2 litres after birth for 5 months from my zebu cow)",converted,630,7,maize: 405; beans: 225,2,,"""2.5 beans"" has no unit, read as bags",3 KM,3,km
+427,Kisumu,5bags of maize and 2 bags of ground nuts,converted,630,7,maize: 450; groundnuts: 180,,,,5km,5,km
+428,Vihiga,"As per last season (2 bags of maize , 1/4 (20koros) beans ) cassava can't estimate , yams can't estimate , bananas last year almost 8 bananas.",converted,220,2.4,maize: 180; beans: 40,,,,5-6 KM to Mahanga stage.,5.5,km
+429,Kisumu,"2bags of maize, Between 40 -60 tones of cane and veges",converted,180,2,maize: 180; sugarcane: 50000,,,,1.5KM,1.5,km
+430,Vihiga,"3 bags of maize , 1/2 beans , Tea - this is just when i have planted",converted,315,3.5,maize: 270; beans: 45,,,"""1/2 beans"" has no unit, read as bags",Almost 4 Km to Muhanga market,4,km
+431,Kisumu,"10 bags of maize,and beans 1 bag",converted,990,11,maize: 900; beans: 90,,,,5km,5,km
+432,Kisumu,6 bags of maize and 100 stalks of bananas,converted,540,6,maize: 540,,100 stalks,,5km,5,km
+433,Vihiga,"5 bags of maize , 1 bag of beans , 7 bags of groundnuts",converted,1170,13,maize: 450; beans: 90; groundnuts: 630,,,,3 Km to Muhanga,3,km
+434,Vihiga,"3 bags of maize , 1/2 bag beans , Milk (3 cups per day) for a short period after birth",converted,315,3.5,maize: 270; beans: 45,,3 cups,,Approximately 3 km to market,3,km
+435,Vihiga,"2 bags of maize , 1/4 bag beans",converted,202.5,2.3,maize: 180; beans: 23,,,,1 Km,1,km
+436,Vihiga,"2 bags of maize , 10 koro koro beans , 1 bag ground nuts",converted,290,3.2,maize: 180; beans: 20; groundnuts: 90,,,,Approximately 1 KM,1,km
+437,Vihiga,2bags of maize per year and 1 bag of sukuma wiki,converted,180,2,maize: 180; vegetables: 90,,,,2km,2,km
+438,Vihiga,2 bags of maize and 5 bags of nappier grass,converted,180,2,maize: 180; fodder: 450,,,,2km,2,km
+439,Vihiga,"1.5 bags of maize , 8 korokoros",converted,151,1.7,maize: 151,,,,2 km,2,km
+440,Vihiga,"6 bags of maize or even 3 depending on the type of seeds (one acre fund or traditional seeds ) , beans 1 korokoros , some vegetables can't quantify, Milk from cows",converted,542,6,maize: 540; beans: 2,,,,Approximately 4 KM to Emusire market,4,km
+441,Vihiga,"Little nappier and 10-15 bags per year,2-3 bags",converted,225,2.5,fodder: 1125; unnamed crop: 225,,,,3km,3,km
+442,Vihiga,"1, bag of maize",converted,90,1,unnamed crop: 90,,,"""1"" has no unit, read as bags",Almost 2 KM,2,km
+443,Vihiga,11bags of maize and 2 bags ofaize,converted,1170,13,maize: 1170,,,,3km,3,km
+444,Vihiga,2 bags of maize and 5 gorogoros of beans,converted,190,2.1,maize: 180; beans: 10,,,,3km,3,km
+445,Kisumu,3 sucks of Maize 270kg,converted,270,3,maize: 270,,,"converted by hand: 3 sacks = 270 kg, stated twice",0.5km.,0.5,km
+446,Vihiga,Vegetables cant quantify c5 bags of maize in one season ( but if i use 2 seasons planting 3 bags of maize per season),converted,720,8,maize: 720,,,,3 KM,3,km
+447,Vihiga,"2 bags of maize, 15 korokoros beans",converted,210,2.3,maize: 180; beans: 30,,,,Approximately 2 KM,2,km
+448,Vihiga,"6 bags of maize , 2 bags of beans , vegetables",converted,720,8,maize: 540; beans: 180,,,,3 km,3,km
+449,Kisumu,2bags of maize,converted,180,2,maize: 180,,,,0.5km,0.5,km
+450,Vihiga,"3 bags of maize , 1/2 bag beans",converted,315,3.5,maize: 270; beans: 45,,,,Approximately 1 KM,1,km
+451,Vihiga,"3 bags of maize , 10 koros beans , vegetables",converted,290,3.2,maize: 270; beans: 20,,,,Approximately 2 KM,2,km
+452,Vihiga,"4 bags ,1/2 bag of beans ,2 bags of groundnuts.",converted,585,6.5,unnamed crop: 360; beans: 45; groundnuts: 180,,,,2 km,2,km
+453,Vihiga,"8 bags maize , 2 bags beans (on the purchased land down in Emulavi ) 2 bags around the small farm her",converted,1080,12,maize: 720; beans: 360,,,,3 Km approximately.,3,km
+454,Vihiga,"2 bags maize , 12 koro koro , bananas",converted,204,2.3,maize: 204,,,,Approximately 1 km,1,km
+455,Vihiga,7bags of maize and 1 bag of beans,converted,720,8,maize: 630; beans: 90,,,,4km,4,km
+456,Vihiga,"4 bags of maize , 1/2 bag beans",converted,405,4.5,maize: 360; beans: 45,,,,2 Km,2,km
+457,Vihiga,"1 bag maize, 10 koros beans , vegetables (Unquantified ) Already twice i a year.",converted,110,1.2,maize: 90; beans: 20,,,,3 KM.,3,km
+458,Vihiga,50 bags of maize &2 bags of ground nuts,converted,4680,52,maize: 4500; groundnuts: 180,,,,4-5km,4.5,km
+459,Vihiga,1.5bag of maize and 0.5 bag of beans,converted,180,2,maize: 135; beans: 45,,,,2km,2,km
+460,Vihiga,"8 bags of maize, 2 bags of beans - this is according to last year harvest . Bananas can't be weighed and vary",converted,900,10,maize: 720; beans: 180,,,,Almost 5 KM to Luanda Market.,5,km
+461,Kisumu,1bag of maize and 3 tins of beans,converted,96,1.1,maize: 90; beans: 6,,,,0.5km,0.5,km
+462,Kisumu,90kgs of maize.,converted,90,1,maize: 90,,,,2km,2,km
+463,Vihiga,1 bag of maize and 10 gorogoros,converted,110,1.2,maize: 110,,,,1km,1,km
+464,Vihiga,3bags of maize and 0.5 kg of beans,converted,270.5,3,maize: 270; beans: 1,,,,1.5km,1.5,km
+465,Vihiga,3-4 bags of maize and 1-2bags of beans,converted,450,5,maize: 315; beans: 135,,,,3km,3,km
+466,Vihiga,10 woven bags of tea leaves,converted,,,tea: 900,,,,4km,4,km
+467,Kisumu,1sack of maize and some bananas.,converted,90,1,maize: 90,,,,0.5km,0.5,km
+468,Kisumu,1bag of maize,converted,90,1,maize: 90,,,,1km,1,km
+469,Kisumu,1bag of maize.,converted,90,1,maize: 90,,,,1.5km,1.5,km
+470,Vihiga,Only for consumption,unclear,,,,,,,1.5km,1.5,km
+471,Kisumu,8 bags of maize,converted,720,8,maize: 720,,,,2,2,no unit; read as km
+472,Kisumu,50tonnes of sugarcane,converted,,,sugarcane: 50000,,,,1,1,no unit; read as km
+473,Kisumu,124 tones of sugarcane,converted,,,sugarcane: 124000,,,,1,1,no unit; read as km
+474,Kisumu,5,converted,450,5,unnamed crop: 450,,,"""5"" has no unit, read as bags",2,2,no unit; read as km
+475,Kisumu,10,converted,900,10,unnamed crop: 900,,,"""10"" has no unit, read as bags",1,1,no unit; read as km
+476,Kisumu,6bags of maize,converted,540,6,maize: 540,,,,1,1,no unit; read as km
+477,Vihiga,3bags of maize,converted,270,3,maize: 270,,,,2km,2,km
+478,Kisumu,30,converted,2700,30,unnamed crop: 2700,,,"""30"" has no unit, read as bags",2,2,no unit; read as km
+479,Kisumu,20,converted,1800,20,unnamed crop: 1800,,,"""20"" has no unit, read as bags",2,2,no unit; read as km
+480,Kisumu,"240 tonnnes of Sugarcane for his 7 and half acre,",converted,,,sugarcane: 240000,,,,1,1,no unit; read as km
+481,Vihiga,Season 1 -3 bags and season 2 atleast 2bags,converted,450,5,unnamed crop: 450,,,converted by hand: 3 + 2 bags over two seasons,3km,3,km
+482,Vihiga,1 bag for consumption only,converted,90,1,unnamed crop: 90,,,,2km,2,km
+483,Vihiga,0.5 bag of maize low season on a high season 2bags of maize,converted,45,0.5,maize: 45,,,,14 km to Luanda and 5km to Esibuye,5,km; nearest of 2 markets
+484,Vihiga,"1 bag of maize ,1gororo soya beans and 2 gororos of ground nuts",converted,96,1.1,maize: 90; beans: 2; groundnuts: 4,,,,3km,3,km
+485,Vihiga,1 bag of sukuma wiki and 1 bag of maize of maize,converted,90,1,vegetables: 90; maize: 90,,,,2.5km,2.5,km
+486,Vihiga,3 bags of maize at times 4 bags and 1 bag of beans with sukumawiki,converted,720,8,maize: 630; beans: 90,,,,3km,3,km
+487,Vihiga,1 bag of maize .handful of vegetables,converted,90,1,maize: 90,,,,3km,3,km
+488,Vihiga,3bags of maize,converted,270,3,maize: 270,,,,2.5km,2.5,km
+489,Vihiga,3bags of maize and 1 bag of kales with some nappier grass,converted,270,3,maize: 270; vegetables: 90,,,,3km,3,km
+490,Vihiga,1 bag of maize and 2 bags of tea 3leaves,converted,90,1,maize: 90; tea: 180,,,,3.2km,3.2,km
+491,Vihiga,"1 bag of tea leaves, veges and 3 bags of maize",converted,270,3,tea: 90; maize: 270,,,,2.8km,2.8,km
+492,Vihiga,1bags of tea leaves 1 bag of maize,converted,90,1,tea: 90; maize: 90,,,,1.5km,1.5,km
+493,Vihiga,2,converted,180,2,unnamed crop: 180,,,"""2"" has no unit, read as bags",3,3,no unit; read as km
+494,Vihiga,"2 -3 bags of maize ,",converted,225,2.5,maize: 225,,,,4.5 km,4.5,km
+495,Vihiga,"3 bags of maize, kales - unable to quantify due to variation, beans - 1/4 bag",converted,292.5,3.3,maize: 270; beans: 23,,,,3 Km,3,km
+496,Vihiga,2.5 bags of maize and 8 of beans,converted,945,10.5,maize: 225; beans: 720,,,"""8 of beans"" has no unit, read as bags",5km,5,km
+497,Vihiga,8 bags of maize and a bag of beans,converted,810,9,maize: 720; beans: 90,,,,0.5 Km,0.5,km
+498,Vihiga,"1 bag a whole sack of maize ,20 tins of beans",converted,130,1.4,maize: 90; beans: 40,,,converted by hand: 1 bag maize; 20 tins beans,5 km,5,km
+499,Vihiga,4,converted,360,4,unnamed crop: 360,,,"""4"" has no unit, read as bags",3,3,no unit; read as km
+500,Vihiga,2bags of maize,converted,180,2,maize: 180,,,,4km,4,km
+501,Vihiga,10 bags of maize and 4 bags of beans,converted,1260,14,maize: 900; beans: 360,,,,1 Km,1,km
+502,Vihiga,"As per last year - 11 bags of maize, 3 bags of beans",converted,1260,14,maize: 990; beans: 270,,,,Approximately 3 Km,3,km
+503,Vihiga,1,converted,90,1,unnamed crop: 90,,,"""1"" has no unit, read as bags",4,4,no unit; read as km
+504,Vihiga,6 bags of maize,converted,540,6,maize: 540,,,,1 Km,1,km
+505,Vihiga,1,converted,90,1,unnamed crop: 90,,,"""1"" has no unit, read as bags",3,3,no unit; read as km
+506,Vihiga,1 bag of maize and tea leaves,converted,90,1,maize: 90,,,,6km,6,km
+507,Vihiga,"22 -25 bags of maize,15 bags of maize , 5 bags of groundnuts",converted,3915,43.5,maize: 3465; groundnuts: 450,,,,5 km,5,km
+508,Vihiga,"2 bags of maize , Napier grass can't quantify, milk variee",converted,180,2,maize: 180,,,,3 Km,3,km
+509,Vihiga,Nappier grass 2 bags,converted,,,fodder: 180,,,,6km,6,km
+510,Vihiga,7 bags of maize,converted,630,7,maize: 630,,,,2 Km,2,km
+511,Vihiga,"20 bags of maize,15 bags of beans",converted,3150,35,maize: 1800; beans: 1350,,,,5 km,5,km
+512,Vihiga,"5 bags of maize , 1 bag of beans , napier grass , cassavas, sweet potatoes",converted,540,6,maize: 450; beans: 90,,,,2 km,2,km
+513,Vihiga,0.5 bag of maize and 4 baskets of tea leaves,converted,45,0.5,maize: 45,,4 baskets,,6km,6,km
+514,Vihiga,15 bags of maize and 6 bags of beans,converted,1890,21,maize: 1350; beans: 540,,,,1.5Km,1.5,km
+515,Vihiga,"9 bags of maize, 2 bags of beans , Sweet potatoes (unquantified ) , Milk (_2-3 litres)",converted,990,11,maize: 810; beans: 180,2.5,,,"2,KM",2,km
+516,Vihiga,15 bags of maize and 6 bags of sweet potatoes,converted,1890,21,maize: 1350; sweet potatoes: 540,,,,2.5 KM,2.5,km
+517,Vihiga,4,converted,360,4,unnamed crop: 360,,,"""4"" has no unit, read as bags",3,3,no unit; read as km
+518,Vihiga,10 bags of maize,converted,900,10,maize: 900,,,,2.5 Km,2.5,km
+519,Vihiga,More than 10 bags 2 bags of beans,converted,1080,12,unnamed crop: 900; beans: 180,,,,2 km,2,km
+520,Vihiga,1,converted,90,1,unnamed crop: 90,,,"""1"" has no unit, read as bags",2,2,no unit; read as km
+521,Vihiga,10 bags of maize,converted,900,10,maize: 900,,,,3 Km,3,km
+522,Vihiga,"8 bags of maize , 2 bags of beans , milk",converted,900,10,maize: 720; beans: 180,,,,2 Km,2,km
+523,Vihiga,"6_10 bags of maize, 5 tins of beans",converted,910,10.1,maize: 900; beans: 10,,,,3 km,3,km
+524,Vihiga,1 bag of maize,converted,90,1,maize: 90,,,,6 km,6,km
+525,Vihiga,4-6 bags of maize,converted,450,5,maize: 450,,,,3 km,3,km
+526,Vihiga,"5 bags of maize , 1 bag beans .",converted,540,6,maize: 450; beans: 90,,,,3 Km,3,km
+527,Vihiga,8 bags of maize,converted,720,8,maize: 720,,,,3 Km,3,km
+528,Vihiga,1,converted,90,1,unnamed crop: 90,,,"""1"" has no unit, read as bags",5,5,no unit; read as km
+529,Vihiga,5-6 bags of maize,converted,495,5.5,maize: 495,,,,3 km,3,km
+530,Vihiga,4 bags if maize,converted,360,4,maize: 360,,,,7km,7,km
+531,Vihiga,6 bags of maize and 2 bags of beans,converted,720,8,maize: 540; beans: 180,,,,4 Km,4,km
+532,Vihiga,3,converted,270,3,unnamed crop: 270,,,"""3"" has no unit, read as bags",5,5,no unit; read as km
+533,Vihiga,Approximately 52 tonnes of tea as of last year,converted,,,tea: 52000,,,,4 Km,4,km
+534,Vihiga,5 bags of maize and 1 bag of beans,converted,540,6,maize: 450; beans: 90,,,,10km,10,km
+535,Vihiga,"12 bags of maize , 4 bags of beans (but varies with rains )",converted,1440,16,maize: 1080; beans: 360,,,,3- 4 KM Approximately,3.5,km
+536,Vihiga,"2 bags of maize,5 tins of beans",converted,190,2.1,maize: 180; beans: 10,,,,3 km,3,km
+537,Vihiga,"25 bags of maize , 20 bags of beans,1 sack of arrowroots",converted,4140,46,maize: 2250; beans: 1800; arrowroots: 90,,,,2.5 km,2.5,km
+538,Vihiga,8 bags of maize,converted,720,8,maize: 720,,,,2 Km,2,km
+539,Vihiga,"7 bags of maize , 3 bags of beans",converted,900,10,maize: 630; beans: 270,,,,4 Km,4,km
+540,Vihiga,1,converted,90,1,unnamed crop: 90,,,"""1"" has no unit, read as bags",5,5,no unit; read as km
+541,Vihiga,8 bags of maize,converted,720,8,maize: 720,,,,3 Km,3,km
+542,Vihiga,1,converted,90,1,unnamed crop: 90,,,"""1"" has no unit, read as bags",6,6,no unit; read as km
+543,Vihiga,15 bags of maize,converted,1350,15,maize: 1350,,,,2.5 Km,2.5,km
+544,Vihiga,3 bags of maize and 0.5 bags beans,converted,315,3.5,maize: 270; beans: 45,,,,5 km,5,km
+545,Vihiga,4 bags of maize and 1 bag of beans,converted,450,5,maize: 360; beans: 90,,,,3km,3,km
+546,Vihiga,"3 bags of maize, 1/4 bag of beans",converted,292.5,3.3,maize: 270; beans: 23,,,,Approximately 2 KM,2,km
+547,Vihiga,Nil,blank,,,,,,,3km,3,km
+548,Vihiga,"17 bags of maize, 6 bags of beans",converted,2070,23,maize: 1530; beans: 540,,,,5 Km to Majengo market ( Lusiola is just a stage ),5,km
+549,Vihiga,10 bags of maize and 2 bags of nappies grass,converted,1080,12,maize: 1080,,,,3km,3,km
+550,Vihiga,11 bags of maize 2 bags of beans (as per last year ),converted,1170,13,maize: 990; beans: 180,,,,5 Km,5,km
+551,Vihiga,3 bags of maize,converted,270,3,maize: 270,,,,12km,12,km
+552,Vihiga,"5 bags of maize , 1 bag of beans",converted,540,6,maize: 450; beans: 90,,,,3-4 km,3.5,km
+553,Vihiga,2 bags of maize and 1/2 Kunde,converted,180,2,maize: 180,,,,4km,4,km
+554,Vihiga,2 bags of nappies grass and 5 liters of milk monthly,converted,180,2,unnamed crop: 180,60,,,3km,3,km
+555,Vihiga,5 bags of maize with major production in the first season and 1 bag of ground nuts,converted,540,6,maize: 450; groundnuts: 90,,,,4km,4,km

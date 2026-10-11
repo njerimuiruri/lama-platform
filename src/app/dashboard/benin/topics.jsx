@@ -90,7 +90,7 @@ function GroupedChart({ qKey, grouping, highlight, onHighlight, title, subtitle,
     return (
         <ChartCard
             title={title}
-            subtitle={subtitle ?? '% of each group who chose each answer — people could choose several'}
+            subtitle={subtitle ?? '% of each group who chose each answer. People could choose several.'}
             legend={legendFor(grouping, highlight, onHighlight)}
             table={{ columns: ['Answer', ...groups.map(g => g.label)], rows: options.map(o => [o, ...groups.map(g => pct1(shareFor(o, g)))]) }}
         >
@@ -170,7 +170,7 @@ export function PeopleTopic({ grouping, highlight }) {
             <KeyFinding
                 stat={N}
                 statLabel={`people interviewed in ${data.meta.place}`}
-                finding={`${gender.find(g => g.key === 'Man').n} men and ${gender.find(g => g.key === 'Woman').n} women — most are married (${pct(married)}) and work in the informal sector (${pct(informal)}).`}
+                finding={`${gender.find(g => g.key === 'Man').n} men and ${gender.find(g => g.key === 'Woman').n} women. Most are married (${pct(married)}) and work in the informal sector (${pct(informal)}).`}
                 detail={`${pct(men)} of households are headed by a man. Fieldwork: ${fieldworkDates(data.meta.fieldwork)}.`}
             />
             <div className="grid lg:grid-cols-2 gap-5">
@@ -203,7 +203,7 @@ export function PeopleTopic({ grouping, highlight }) {
             </div>
             <Takeaway>
                 Half of the interviews took place in Aklampa, so results lean towards that arrondissement. Men outnumber
-                women two to one — keep this in mind when reading totals, and use the gender comparison to see women&apos;s answers on their own.
+                women two to one. Keep this in mind when reading totals, and use the gender comparison to see women&apos;s answers on their own.
             </Takeaway>
         </div>
     );
@@ -224,7 +224,7 @@ export function FarmingTopic({ grouping, highlight, onHighlight }) {
         <div className="space-y-5">
             <KeyFinding
                 stat={pct(own)}
-                statLabel="own farmland — almost all of it inherited"
+                statLabel="own farmland, almost all of it inherited"
                 finding={hi.value >= lo.value * 1.3
                     ? `${lo.label} earn much less from farming: a median of ${fcfa(lo.value)} a year, against ${fcfa(hi.value)} for ${lower(hi.label)}.`
                     : `Median farm income is similar across groups (${income.map(g => `${lower(g.label)} ${fcfa(g.value)}`).join(', ')}).`}
@@ -242,7 +242,7 @@ export function FarmingTopic({ grouping, highlight, onHighlight }) {
                 <div className="space-y-5">
                     <ChartCard
                         title="Median annual farm income"
-                        subtitle="FCFA per year — half earn more, half earn less"
+                        subtitle="FCFA per year. Half earn more, half earn less"
                         legend={legendFor(grouping, highlight, onHighlight)}
                         footnote={`Everyone: ${fcfa(data.income.overall)}. Medians are used because a few very large incomes would distort an average.`}
                         table={{ columns: ['Group', 'Median income (FCFA)'], rows: income.map(g => [g.label, Math.round(g.value).toLocaleString()]) }}
@@ -292,7 +292,7 @@ export function ImpactsTopic({ grouping, highlight, onHighlight }) {
                 stat={pct(overallShare('D1', top[0]))}
                 statLabel={`have seen ${lower(top[0])}`}
                 finding={`${top[0]}, ${lower(top[1])} (${pct(overallShare('D1', top[1]))}) and ${lower(top[2])} (${pct(overallShare('D1', top[2]))}) are what people notice most.`}
-                detail={`${pct(livelihoods)} say climate change has hit their livelihoods — mostly through lower crop yields.`}
+                detail={`${pct(livelihoods)} say climate change has hit their livelihoods, mostly through lower crop yields.`}
             />
             <div className="grid lg:grid-cols-2 gap-5">
                 <GroupedChart
@@ -306,7 +306,7 @@ export function ImpactsTopic({ grouping, highlight, onHighlight }) {
                 <RankedChart
                     qKey="C2"
                     title="Where has climate change made people more vulnerable?"
-                    subtitle={`% of all ${N} people — people could choose several`}
+                    subtitle={`% of all ${N} people. People could choose several.`}
                 />
             </div>
             <Takeaway>
@@ -363,13 +363,13 @@ export function InformationTopic({ grouping, highlight, onHighlight }) {
                 <RankedChart
                     qKey="C4"
                     title="What keeps marginalised groups out of adaptation programmes?"
-                    subtitle={`% of all ${N} people — people could choose several`}
+                    subtitle={`% of all ${N} people. People could choose several.`}
                     exclude={['Other (specify)']}
                 />
             </div>
             <Takeaway>
                 People are largely outside the information and planning loop: few receive climate information and almost no
-                one has been consulted. Lack of information is also named as the main barrier for marginalised groups — so
+                one has been consulted. Lack of information is also named as the main barrier for marginalised groups, so
                 reliable, local climate information is a practical first step.
             </Takeaway>
         </div>
@@ -446,7 +446,7 @@ export function FinanceTopic({ grouping, highlight, onHighlight }) {
             <KeyFinding
                 stat={pct(overallShare('H3_all', 'Yes'))}
                 statLabel="have access to any financing"
-                finding={`${topSource} is the main source of adaptation funding for ${pct(overallShare('H1', topSource))} of people — they pay for adaptation themselves.`}
+                finding={`${topSource} is the main source of adaptation funding for ${pct(overallShare('H1', topSource))} of people: they pay for adaptation themselves.`}
                 detail={compareGroups(access.map(a => ({ label: a.label, value: a.value })), 'have access to financing')}
             />
             <div className="grid lg:grid-cols-2 gap-5">
@@ -476,12 +476,12 @@ export function FinanceTopic({ grouping, highlight, onHighlight }) {
                 <RankedChart
                     qKey="H5"
                     title="Why is climate finance hard to reach?"
-                    subtitle={`% of all ${N} people — people could choose several`}
+                    subtitle={`% of all ${N} people. People could choose several.`}
                 />
             </div>
             <Takeaway>
                 Most households fund adaptation from their own pockets. The main obstacle to outside funding is not knowing
-                it exists, followed by requirements people cannot meet — clear information and simpler access would open the door.
+                it exists, followed by requirements people cannot meet. Clear information and simpler access would open the door.
             </Takeaway>
         </div>
     );
@@ -498,7 +498,7 @@ export function IndicatorsTopic({ grouping, highlight, onHighlight }) {
                 stat={pct(overallShare('g_4_ranked_indicators_1st_choice', first[0]))}
                 statLabel={`rank "${lower(first[0])}" as the best sign of a resilient farm`}
                 finding={`To judge whether adaptation works, people look first at ${lower(rankedOptions('G9', { exclude: ['Other'] })[0])} (${pct(overallShare('G9', rankedOptions('G9', { exclude: ['Other'] })[0]))}) and ${lower(rankedOptions('G9', { exclude: ['Other'] })[1])} (${pct(overallShare('G9', rankedOptions('G9', { exclude: ['Other'] })[1]))}).`}
-                detail="These are the community's own measures of success — the locally led indicators LAMA sets out to capture."
+                detail="These are the community's own measures of success: the locally led indicators LAMA sets out to capture."
             />
             <div className="grid lg:grid-cols-2 gap-5">
                 <GroupedChart
@@ -511,12 +511,12 @@ export function IndicatorsTopic({ grouping, highlight, onHighlight }) {
                 />
                 <RankedChart
                     qKey="g_4_ranked_indicators_1st_choice"
-                    title="Best sign of a resilient farm — first choice"
+                    title="Best sign of a resilient farm (first choice)"
                     subtitle={`% of all ${N} people ranking each indicator first`}
                 />
             </div>
             <Takeaway>
-                Communities measure resilience through the land itself — healthy soil, steady yields and water. Indicators
+                Communities measure resilience through the land itself: healthy soil, steady yields and water. Indicators
                 built around these will be understood and trusted locally.
             </Takeaway>
         </div>

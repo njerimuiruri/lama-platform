@@ -26,7 +26,7 @@ function tally(projects, field, limit) {
 }
 
 /* Country summary shown when a country is clicked on the resilience map */
-export default function CountrySnapshotModal({ country, projects, theme, onClose }) {
+export default function CountrySnapshotModal({ country, region, projects, theme, onClose, onShowInList }) {
     const [page, setPage] = useState(0);
 
     // Close on Escape and stop the page behind from scrolling
@@ -45,11 +45,11 @@ export default function CountrySnapshotModal({ country, projects, theme, onClose
         const active = projects.filter(p => p['Implementation Status'] === 'Under Implementation').length;
         return {
             active,
-            region: tally(projects, 'Region', 1)[0]?.name,
+            region: region ?? tally(projects, 'Region', 1)[0]?.name,
             themes: tally(projects, 'Thematic Area(s)', 5),
             funders: tally(projects, 'Funders', 3),
         };
-    }, [projects]);
+    }, [projects, region]);
 
     // Largest projects first
     const sorted = useMemo(() => [...projects].sort((a, b) => amountOf(b) - amountOf(a)), [projects]);
@@ -213,13 +213,23 @@ export default function CountrySnapshotModal({ country, projects, theme, onClose
                 {/* Footer */}
                 <div className="flex items-center justify-between gap-4 px-5 sm:px-7 py-4 border-t border-gray-100 bg-gray-50/60 rounded-b-2xl">
                     <p className="text-xs text-gray-500 hidden sm:block">Largest projects shown first</p>
-                    <a
-                        href={databaseHref}
-                        className="group inline-flex items-center gap-2 text-sm font-semibold text-[#0d9c5a] hover:text-emerald-800 ml-auto"
-                    >
-                        Open {country} in the project database
-                        <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                    </a>
+                    {onShowInList ? (
+                        <button
+                            onClick={onShowInList}
+                            className="group inline-flex items-center gap-2 text-sm font-semibold text-[#0d9c5a] hover:text-emerald-800 ml-auto"
+                        >
+                            Show only {country} in the project list
+                            <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                        </button>
+                    ) : (
+                        <a
+                            href={databaseHref}
+                            className="group inline-flex items-center gap-2 text-sm font-semibold text-[#0d9c5a] hover:text-emerald-800 ml-auto"
+                        >
+                            Open {country} in the project database
+                            <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                        </a>
+                    )}
                 </div>
             </div>
         </div>

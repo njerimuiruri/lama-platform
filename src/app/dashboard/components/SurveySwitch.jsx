@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
 const SURVEYS = [
-    { href: '/dashboard/sitedashboard', label: 'Kenya', sub: 'Community survey' },
+    { href: '/dashboard/sitedashboard', label: 'Kenya', sub: 'Household survey' },
     { href: '/dashboard/benin', label: 'Benin', sub: 'Household survey' },
 ];
 

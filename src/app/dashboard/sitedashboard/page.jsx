@@ -1,6 +1,6 @@
 'use client';
 import React, { useEffect, useState } from 'react';
-import { BarChart2, Clock, CloudRain, Eye, Leaf, Users } from 'lucide-react';
+import { BarChart2, CloudRain, Eye, HeartHandshake, Leaf, ShieldAlert, Store, Users } from 'lucide-react';
 import LamaNavbar from '@/components/Navbar/navbar';
 import LamaFooter from '@/components/Footer/footer';
 import PlatformSubNav from '@/components/PlatformSubNav/PlatformSubNav';
@@ -8,42 +8,18 @@ import DataGate from '@/components/ContentGate/DataGate';
 import { RESPONDENTS, GROUPINGS } from '../surveyData';
 import SurveySwitch from '../components/SurveySwitch';
 import {
-    LandTopic, FarmingTopic, PriorityTopic, ImpactsTopic, ClimateInfoTopic, ComingSoonTopic,
+    LandTopic, FarmingTopic, HarvestTopic, PriorityTopic, ImpactsTopic, ClimateInfoTopic, VulnerabilityTopic, BarriersTopic,
 } from '../components/topics';
 
 const TOPICS = [
     { id: 'land-ownership', name: 'Land', icon: Users, component: LandTopic },
     { id: 'farming-system', name: 'Farming', icon: Leaf, component: FarmingTopic },
+    { id: 'harvest-markets', name: 'Harvest & markets', icon: Store, component: HarvestTopic },
     { id: 'priority-sectors', name: 'Priorities', icon: BarChart2, component: PriorityTopic },
     { id: 'observable-impacts', name: 'Climate impacts', icon: Eye, component: ImpactsTopic },
     { id: 'climate-info', name: 'Climate info', icon: CloudRain, component: ClimateInfoTopic },
-    {
-        id: 'coming-soon', name: 'Coming soon', icon: Clock, soon: true,
-        component: () => (
-            <div className="space-y-5">
-            <ComingSoonTopic
-                title="Vulnerability status"
-                description="Which groups face the highest climate vulnerability — by gender, age, location and livelihood. Communities are helping to validate these indicators through ongoing field surveys."
-                views={[
-                    { title: 'Vulnerability by gender', description: 'How climate vulnerability differs between women and men.' },
-                    { title: 'Vulnerability by age group', description: 'Whether youth, adults or elderly face the greatest risks.' },
-                    { title: 'Where vulnerability is highest', description: 'A map of the areas most exposed to climate shocks.' },
-                    { title: 'Livelihood risk', description: 'Which livelihoods — farming, pastoralism, fishing — are most at risk.' },
-                ]}
-            />
-            <ComingSoonTopic
-                title="Barriers for marginalized groups"
-                description="What stops women, youth, the elderly and other marginalized groups from accessing climate support. Community members are defining these barriers themselves through participatory research."
-                views={[
-                    { title: 'Access to finance', description: 'Missing loans, insurance or savings for adaptation.' },
-                    { title: 'Information gaps', description: 'Who lacks early warnings, climate information or training.' },
-                    { title: 'Social and cultural barriers', description: 'How norms and gender roles limit participation in climate decisions.' },
-                    { title: 'Policy and institutions', description: 'Gaps in policy, land rights or institutional support.' },
-                ]}
-            />
-            </div>
-        ),
-    },
+    { id: 'vulnerability', name: 'Vulnerability', icon: HeartHandshake, component: VulnerabilityTopic },
+    { id: 'barriers', name: 'Barriers', icon: ShieldAlert, component: BarriersTopic },
 ];
 
 const LandDashboard = () => {
@@ -83,12 +59,15 @@ const LandDashboard = () => {
                         <div>
                             <h1 className="text-2xl sm:text-3xl font-bold text-gray-900">What communities told us</h1>
                             <p className="text-gray-500 mt-1.5 max-w-2xl">
-                                Community survey results on land, farming, climate impacts and climate information. Pick a topic, then compare groups.
+                                Household survey results on land, farming, harvests, climate impacts, vulnerability and the barriers people face.
+                                Pick a topic, then compare women and men, age groups or counties.
                             </p>
-                            <p className="mt-3 inline-flex items-center gap-2 rounded-full bg-gray-100 px-3 py-1.5 text-xs text-gray-600">
-                                <span className="font-semibold text-gray-900">{RESPONDENTS} people surveyed</span>
+                            <p className="mt-3 inline-flex flex-wrap items-center gap-x-2 gap-y-1 rounded-full bg-gray-100 px-3 py-1.5 text-xs text-gray-600">
+                                <span className="font-semibold text-gray-900">{RESPONDENTS} households surveyed</span>
                                 <span className="text-gray-400">·</span>
                                 {GROUPINGS.gender.groups.map(g => `${g.n} ${g.label.toLowerCase()}`).join(' · ')}
+                                <span className="text-gray-400">·</span>
+                                {GROUPINGS.county.groups.map(g => g.label).join(', ')} counties
                             </p>
                         </div>
                         <SurveySwitch />
@@ -152,7 +131,7 @@ const LandDashboard = () => {
                         </div>
                         {!topic.soon && (
                             <p className="mt-4 text-xs text-gray-400">
-                                Source: LAMA community survey, {RESPONDENTS} respondents. Hover over a bar for details, click a legend to highlight a group, or switch a chart to a table.
+                                Source: LAMA household survey, {RESPONDENTS} respondents in Kisumu, Vihiga and Nandi counties. Hover over a bar for details, click a legend to highlight a group, or switch a chart to a table.
                             </p>
                         )}
                     </DataGate>

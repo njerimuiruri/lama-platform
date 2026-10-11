@@ -1,23 +1,5 @@
 // Cleans up values in data/data/projects.json so filters, maps and lists agree.
-
-// Project country names → the names used by the world-atlas map
-const COUNTRY_NAMES = {
-    "Côte d'Ivoire": 'Ivory Coast',
-    'Democratic Republic of the Congo': 'Dem. Rep. Congo',
-    'Swaziland': 'Eswatini',
-    'United Republic of Tanzania': 'Tanzania',
-};
-
-export function normaliseCountry(name) {
-    const trimmed = (name || '').trim();
-    return COUNTRY_NAMES[trimmed] ?? trimmed;
-}
-
-export function normaliseRegion(region) {
-    const value = (region || '').trim();
-    if (!value || value.toLowerCase() === 'none') return 'Other';
-    return value.charAt(0).toUpperCase() + value.slice(1);
-}
+// Country names and regions live in ./africaRegions.js.
 
 export function cleanValue(value) {
     const v = (value || '').trim();
@@ -25,6 +7,22 @@ export function cleanValue(value) {
 }
 
 export const amountOf = (project) => parseFloat(project['Project Amount ($ Million)'] || 0) || 0;
+
+// One funder entry can list several ("AfDB, Government, GCA"); tidy the common spellings
+const FUNDER_LABELS = {
+    'GCF': 'Green Climate Fund',
+    'GEF Trust Fund': 'Global Environment Facility',
+    'UNDP GEF': 'Global Environment Facility',
+    'African Development Bank (AFDB)': 'African Development Bank',
+    'African Development Bank (AfDB)': 'African Development Bank',
+    'World Food Programme (WFP)': 'World Food Programme',
+    'GCA': 'Global Center on Adaptation',
+};
+export function fundersOf(project) {
+    const raw = cleanValue(project.Funders);
+    if (!raw) return [];
+    return [...new Set(raw.split(',').map(f => f.trim()).filter(Boolean).map(f => FUNDER_LABELS[f] ?? f))];
+}
 
 // First year of a period such as "2020-2026"
 export const startYear = (project) => parseInt(String(project.Period || '').split('-')[0], 10) || 0;

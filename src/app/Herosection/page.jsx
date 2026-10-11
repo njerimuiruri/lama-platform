@@ -32,7 +32,7 @@ function useCountUp(target, duration = 1400) {
 // Inline number that counts up to `value`
 const CountUp = ({ value, duration }) => {
     const current = useCountUp(value, duration);
-    return <>{value ? Math.round(current).toLocaleString() : '—'}</>;
+    return <>{value ? Math.round(current).toLocaleString() : '…'}</>;
 };
 
 const StatCounter =({ value, format, label, icon: Icon, delay }) => {
@@ -44,7 +44,7 @@ const StatCounter =({ value, format, label, icon: Icon, delay }) => {
                 <span className="text-[11px] font-semibold uppercase tracking-wider">{label}</span>
             </div>
             <p className="text-2xl sm:text-3xl font-bold text-gray-900 tabular-nums">
-                {value ? format(current) : '—'}
+                {value ? format(current) : '…'}
             </p>
         </div>
     );
@@ -156,7 +156,7 @@ const LAMAHeroSection = () => {
                                 <div>
                                     <p className="text-[11px] font-bold uppercase tracking-widest text-gray-400">Indicator records</p>
                                     <p className="text-3xl font-bold text-gray-900 tabular-nums mt-1">
-                                        {levels.total ? fmtInt(liveTotal) : '—'}
+                                        {levels.total ? fmtInt(liveTotal) : '…'}
                                     </p>
                                 </div>
                                 <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-2.5 py-1 text-[11px] font-semibold text-emerald-700">
@@ -187,7 +187,7 @@ const LAMAHeroSection = () => {
 
                             {/* Most active countries */}
                             <div className="mt-6 pt-5 border-t border-gray-100">
-                                <p className="text-[11px] font-bold uppercase tracking-widest text-gray-400 mb-3">Most active countries</p>
+                                <p className="text-[11px] font-bold uppercase tracking-widest text-gray-400 mb-3">Most active countries In Africa</p>
                                 <div className="grid grid-cols-3 gap-2">
                                     {projects.top.map(({ name, count }) => (
                                         <div key={name} className="rounded-xl bg-gray-50 px-3 py-2.5">
