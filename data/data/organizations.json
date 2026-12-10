@@ -1,0 +1,184 @@
+{
+  "title": "Organizations involved in the LAMA study",
+  "source": "public/documents/ORGS-INVOLVEDINLAMAPROJECT.xlsx",
+  "notes": "Locations are recorded at county level only. Map points are placed around each county headquarters and are approximate.",
+  "counties": [
+    { "key": "kisumu", "name": "Kisumu", "lat": -0.0917, "lng": 34.768 },
+    { "key": "vihiga", "name": "Vihiga", "lat": 0.0833, "lng": 34.7167 },
+    { "key": "nandi", "name": "Nandi", "lat": 0.2039, "lng": 35.105 },
+    { "key": "kakamega", "name": "Kakamega", "lat": 0.2827, "lng": 34.7519 }
+  ],
+  "organizations": [
+    {
+      "id": "sango-bmu-kisumu",
+      "name": "Sango BMU",
+      "county": "Kisumu",
+      "nature": "Men led",
+      "activities": [
+        "Regulating fishing activities along the lake",
+        "Promoting sustainable fishing methods",
+        "Environmental conservation",
+        "Community mobilization and sanitation",
+        "Livelihood improvement"
+      ],
+      "relevance": [],
+      "funder": null,
+      "website": null
+    },
+    {
+      "id": "grassroot-impact-centre-kisumu",
+      "name": "Grassroot Impact Centre",
+      "county": "Kisumu",
+      "nature": null,
+      "activities": [
+        "Provided the coordination framework for implementing the LAMA household survey",
+        "Served as the umbrella organization for the study, engaging the research assistants who supported the household survey and data collection"
+      ],
+      "relevance": [],
+      "funder": null,
+      "website": null
+    },
+    {
+      "id": "ngaos-kisumu",
+      "name": "NGAOs",
+      "county": "Kisumu",
+      "nature": null,
+      "activities": [],
+      "relevance": [],
+      "funder": null,
+      "website": null
+    },
+    {
+      "id": "nyabondo-farmer-school-kisumu",
+      "name": "Nyabondo Farmer School",
+      "county": "Kisumu",
+      "nature": "Youth led",
+      "activities": [
+        "Food security and household nutrition",
+        "Community nutrition and awareness",
+        "Youth economic empowerment",
+        "Tree planting and environmental conservation",
+        "Sustainable land management and soil conservation",
+        "Climate smart agriculture",
+        "Youth participation in agriculture and agribusiness"
+      ],
+      "relevance": [
+        "How households adapt to climate change",
+        "The role of young people in climate change",
+        "Challenges farmers face in accessing climate information and resources",
+        "How changing rainfall patterns affect agricultural production",
+        "How farmers experience climate change"
+      ],
+      "funder": null,
+      "website": null
+    },
+    {
+      "id": "climate-ward-committee-kisumu",
+      "name": "Climate Ward Committee Unit",
+      "county": "Kisumu",
+      "nature": "Community led",
+      "activities": [],
+      "relevance": [],
+      "funder": null,
+      "website": null
+    },
+    {
+      "id": "forezava-vihiga",
+      "name": "FOREZAVA",
+      "county": "Vihiga",
+      "nature": "Youth led",
+      "activities": [
+        "Environmental conservation",
+        "Tree planting",
+        "Climate smart agriculture",
+        "Youth and women empowerment",
+        "Community mobilization",
+        "Capacity building",
+        "Food security",
+        "Sports and arts"
+      ],
+      "relevance": [
+        "Community resilience",
+        "Environmental health",
+        "Climate smart agriculture",
+        "Sustainable livelihoods",
+        "Locally led climate adaptation"
+      ],
+      "funder": null,
+      "website": null
+    },
+    {
+      "id": "climate-ward-committee-vihiga",
+      "name": "Climate Ward Committee Unit",
+      "county": "Vihiga",
+      "nature": "Community led",
+      "activities": [
+        "Identify climate change challenges",
+        "Mobilize community participation",
+        "Prioritize climate change interventions",
+        "Develop and submit project proposals in the community",
+        "Promote climate change awareness",
+        "Monitor and evaluate climate projects",
+        "Facilitate partnerships and collaboration",
+        "Mobilize resources",
+        "Promote inclusive community engagement",
+        "Link community priorities with county climate plans and budgets"
+      ],
+      "relevance": [],
+      "funder": null,
+      "website": null
+    },
+    {
+      "id": "church-of-christ-vihiga",
+      "name": "Church of Christ",
+      "county": "Vihiga",
+      "nature": "Community led",
+      "activities": [
+        "Provided the space and venue for the focus group discussions (FGDs)"
+      ],
+      "relevance": [],
+      "funder": null,
+      "website": null
+    },
+    {
+      "id": "climate-ward-committee-nandi",
+      "name": "Climate Ward Committee Unit",
+      "county": "Nandi",
+      "nature": "Community led",
+      "activities": [],
+      "relevance": [],
+      "funder": null,
+      "website": null
+    },
+    {
+      "id": "nandi-farmers-of-kapkunyuk-nandi",
+      "name": "Nandi Farmers of Kapkunyuk",
+      "county": "Nandi",
+      "nature": "Men & community led",
+      "activities": [],
+      "relevance": [],
+      "funder": null,
+      "website": null
+    },
+    {
+      "id": "women-for-trees-nandi",
+      "name": "Women for Trees",
+      "county": "Nandi",
+      "nature": "Women led",
+      "activities": [],
+      "relevance": [],
+      "funder": null,
+      "website": null
+    },
+    {
+      "id": "mmust-kakamega",
+      "name": "Masinde Muliro University of Science and Technology",
+      "county": "Kakamega",
+      "nature": null,
+      "activities": [],
+      "relevance": [],
+      "funder": null,
+      "website": null
+    }
+  ]
+}

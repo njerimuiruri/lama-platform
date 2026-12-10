@@ -183,6 +183,11 @@ const LamaNavbar = () => {
           description: "Research publications and reports",
         },
         {
+          name: "Organizations",
+          href: "/stakeholders/organizations",
+          description: "CBOs and partners involved in LAMA",
+        },
+        {
           name: "Diaries",
           href: "/stakeholders/diaries-blogs",
           description: "LAMA Diaries & Blogs",
