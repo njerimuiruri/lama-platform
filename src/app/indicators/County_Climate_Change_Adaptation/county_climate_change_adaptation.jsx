@@ -63,7 +63,6 @@ export default function CountyDataViewer() {
     const statistics = useMemo(() => {
         const totalInitiatives = data.length;
 
-        // County breakdown
         const countyCounts = {};
         data.forEach(item => {
             if (item.Organisations) {
