@@ -6,6 +6,7 @@ import LockedSection from "@/components/ContentGate/LockedSection";
 import ImpactStoriesTeaser from "@/components/ImpactStories/ImpactStoriesTeaser";
 import MerlSpotlightBanner from "@/components/MerlSpotlightSection/MerlSpotlightBanner";
 import DashboardTeaser from "@/components/DashboardTeaser/DashboardTeaser";
+import OrganizationsTeaser from "@/components/OrganizationsTeaser/OrganizationsTeaser";
 
 // Data first: survey findings, then the project map and indicators, then who we are
 export default function Home() {
@@ -17,6 +18,9 @@ export default function Home() {
 
       {/* Always visible — survey findings that lead into the dashboard */}
       <DashboardTeaser />
+
+      {/* The local organizations behind the study — links to /stakeholders/organizations */}
+      <OrganizationsTeaser />
 
       {/* Locked: blurred teaser of the project map and indicator platforms */}
       <LockedSection>

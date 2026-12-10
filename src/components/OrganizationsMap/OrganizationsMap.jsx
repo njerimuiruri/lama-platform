@@ -5,8 +5,6 @@ import "leaflet/dist/leaflet.css";
 
 const BRAND = "#0d9c5a";
 const BRAND_DARK = "#065f3a";
-const CENTER = [0.06, 34.92]; // western Kenya: Kisumu, Vihiga, Nandi, Kakamega
-const ZOOM = 10;
 const RING = 0.045; // degrees between a county headquarters and the organizations around it
 
 /**
@@ -32,10 +30,12 @@ function placeOrganizations(organizations, counties) {
 export default function OrganizationsMap({ organizations, visibleIds, counties, activeId, onSelect }) {
   const positions = useMemo(() => placeOrganizations(organizations, counties), [organizations, counties]);
   const visible = organizations.filter((o) => visibleIds.has(o.id) && positions[o.id]);
+  // Frame every organization (not just the filtered ones) so the view stays steady
+  const bounds = useMemo(() => Object.values(positions), [positions]);
 
   return (
-    <div className="h-[380px] sm:h-[460px] w-full rounded-xl overflow-hidden border border-gray-100 relative z-0">
-      <MapContainer center={CENTER} zoom={ZOOM} minZoom={7} maxZoom={13} scrollWheelZoom={false} className="h-full w-full">
+    <div className="h-[320px] lg:h-[360px] w-full rounded-xl overflow-hidden border border-gray-100 relative z-0">
+      <MapContainer bounds={bounds} boundsOptions={{ padding: [28, 28] }} zoomSnap={0.5} minZoom={7} maxZoom={13} scrollWheelZoom={false} className="h-full w-full">
         <TileLayer
           attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
           url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
